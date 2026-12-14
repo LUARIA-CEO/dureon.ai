@@ -39,7 +39,7 @@
           <a href="legal.html" aria-current="page">Terms and policies</a>
           <a href="partners.html">Partners</a>
           <a class="lang" href="../legal.html" hreflang="ko" lang="ko"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" /></svg>한국어</a>
-          <a class="button" href="index.html#download">Download</a>
+          <a class="button" href="index.html#download" data-download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg>Download</a>
         </nav>
       </div>
     </header>
@@ -301,22 +301,43 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <nav aria-label="Footer">
-          <a href="../index.html" hreflang="ko" lang="ko">한국어</a>
-          <a href="legal.html">Terms and policies</a>
-          <a href="partners.html">Partners and investors</a>
-          <a href="operators.html">For other countries</a>
-          <a data-href="contactEmail">Contact</a>
-        </nav>
-        <p><span data-text="operator"></span></p>
-        <p>
-          <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
-        </p>
-        <p>
-          Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its
-          makers. Codex, Claude, Gemini, Antigravity and Copilot are trademarks of their owners.
-          Dureon is not affiliated with or endorsed by those companies.
-        </p>
+        <div class="foot-cols">
+          <div class="foot-brand">
+            <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z" /></svg>Dureon</a>
+            <p>A desktop app that donates only what you wrote yourself, to AI in your language.</p>
+          </div>
+          <nav aria-label="Product">
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="index.html#features">Features</a>
+            <a href="index.html#faq">FAQ</a>
+            <a data-href="sourceUrl">Source code</a>
+          </nav>
+          <nav aria-label="Terms and policies">
+            <h2>Terms and policies</h2>
+            <a href="legal.html">Terms and policies</a>
+            <a href="legal.html#privacy">Privacy</a>
+            <a href="legal.html#ai">AI services and their terms</a>
+          </nav>
+          <nav aria-label="More">
+            <h2>More</h2>
+            <a href="partners.html">Partners and investors</a>
+            <a href="operators.html">For other countries</a>
+            <a href="../index.html" hreflang="ko" lang="ko">한국어</a>
+            <a data-href="contactEmail">Contact</a>
+          </nav>
+        </div>
+        <div class="foot-legal">
+          <p><span data-text="operator"></span></p>
+          <p>
+            <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
+          </p>
+          <p>
+            Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its
+            makers. Codex, Claude, Gemini, Antigravity and Copilot are trademarks of their owners.
+            Dureon is not affiliated with or endorsed by those companies.
+          </p>
+        </div>
       </div>
     </footer>
     <script src="../site.js"></script>

@@ -29,8 +29,9 @@
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
   </head>
-  <body>
+  <body class="home">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="site-header">
       <div class="wrap">
@@ -44,90 +45,163 @@
           두레온
         </a>
         <nav class="nav" aria-label="주요 메뉴">
+          <a href="#features">기능</a>
           <a href="#what">나가는 것</a>
           <a href="#how">기부 순서</a>
-          <a href="#connect">연결 방식</a>
           <a href="#faq">자주 묻는 질문</a>
           <a href="partners.html">협력·투자</a>
           <a class="lang" href="en/index.html" hreflang="en" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" /></svg>English</a>
-          <a class="button" href="#download">내려받기</a>
+          <a class="button" href="#download" data-download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg>내려받기</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero">
-        <div class="wrap">
-          <div class="hero-copy">
-            <p class="kicker">우리말 AI를 위한 데이터 기부</p>
+      <section class="top">
+        <div class="wrap top-grid">
+          <div class="top-copy">
+            <p class="eyebrow"><span class="chip" data-text="version">0.1.14 베타</span>Windows용 · 무료 · 소스 공개</p>
             <h1>AI에게 쓴 내 글을<br />우리말 AI에 보탭니다</h1>
-            <p class="lede">내가 직접 쓴 글만 보냅니다. AI의 답변은 내 컴퓨터에 남습니다.</p>
-            <div class="hero-actions">
-              <a class="button" href="#download">베타 받기</a>
-              <a class="button quiet" href="#what">무엇이 나가나요?</a>
+            <p class="lede">
+              두레온은 Codex, Claude Code 같은 AI를 쓰던 구독 그대로 쓰는 데스크톱 앱입니다. 기부를
+              켠 대화에서 내가 직접 친 글만 보내고, AI의 답변은 내 컴퓨터에 남습니다.
+            </p>
+            <div class="getfile">
+              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="곧 공개합니다">
+                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
+                <span class="getfile-name">
+                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
+                  <small>Windows 10·11 · 64비트 · <span data-text="downloadWinSize">213MB</span></small>
+                </span>
+                <span class="getfile-cta"><span data-cta>내려받기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
+              </a>
+              <p class="getfile-meta">
+                <span>macOS는 준비 중</span>
+                <a href="#install">설치 방법과 SHA-256</a>
+                <a data-href="sourceUrl">소스 코드</a>
+              </p>
+              <p class="getfile-handheld" data-handheld hidden>설치 파일은 Windows 컴퓨터용입니다. 컴퓨터에서 dureon.ai를 열어 받아 주세요.</p>
             </div>
-            <p class="hero-note">무료 · Windows (macOS 준비 중) · 기부는 꺼진 채로 시작합니다</p>
+            <ul class="top-facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>기부는 꺼진 채로 시작</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>보내기 전 24시간 대기</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>보낸 뒤에도 철회</li>
+            </ul>
           </div>
+          <figure class="window top-shot">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="shots/thread.webp" width="2240" height="1400" alt="두레온 대화 화면. 머리글에 기부 중, 1개 대기 중, 기부 끄기가 보인다." fetchpriority="high" />
+          </figure>
+        </div>
+      </section>
 
-          <div class="hero-visual">
-            <div
-              class="boundary"
-              role="img"
-              aria-label="원래 대화와 서버로 가는 내용을 나란히 놓은 예시"
-            >
-              <div class="boundary-head">
-                <div>원래 대화</div>
-                <div>서버로 갈 것</div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">나</span>
-                  두레가 무엇인지 한 문장으로 알려 주세요.
-                </div>
-                <div class="given">
-                  <span class="tags"><span class="tag give">내가 쓴 글</span></span>
-                  두레가 무엇인지 한 문장으로 알려 주세요.
-                </div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">AI</span>
-                  두레는 마을 사람들이 농사일을 함께 하려고 만든 모임입니다.
-                </div>
-                <div class="kept">보내지 않음</div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">나</span>
-                  품앗이와는 어떻게 다른가요? 제 번호는 010-1234-5678입니다.
-                </div>
-                <div class="given">
-                  <span class="tags"><span class="tag give">내가 쓴 글</span></span>
-                  품앗이와는 어떻게 다른가요? 제 번호는 <mark>[전화번호]</mark>입니다.
-                </div>
-              </div>
-              <div class="boundary-foot">
-                <div>내 컴퓨터에 남습니다</div>
-                <div>내가 눌러야 나갑니다</div>
-              </div>
-            </div>
-          </div>
+      <div class="works">
+        <div class="wrap">
+          <span>쓰던 AI를 그대로 씁니다</span>
+          <ul>
+            <li>Codex</li>
+            <li>Claude Code</li>
+            <li>Antigravity</li>
+            <li>그 밖의 AI <small>연결만, 기부는 받지 않음</small></li>
+          </ul>
+        </div>
+      </div>
 
-          <h2 class="sr-only">한눈에 보기</h2>
-          <div class="points">
-            <div>
-              <h3>쓰던 AI 그대로</h3>
-              <p>Codex, Claude Code 같은 AI를 내 구독으로 쓰는 데스크톱 앱입니다. 로그인은 각 AI의 공식 프로그램이 하고, 화면은 17개 언어로 볼 수 있습니다.</p>
+      <section id="features">
+        <div class="wrap features">
+          <article class="feature">
+            <div class="feature-text">
+              <span class="feature-num">01</span>
+              <h2>무엇이 나가는지<br />먼저 보여 줍니다</h2>
+              <p>
+                처음 기부를 켜면 내 대화로 만든 예시가 나옵니다. 왼쪽이 원래 대화이고, 오른쪽이
+                서버로 갈 내용입니다.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>내가 직접 친 글만</strong>
+                  <span>AI의 답변, AI가 만든 코드, 붙여 넣은 글, 첨부 파일은 내 컴퓨터에 남습니다.</span>
+                </li>
+                <li>
+                  <strong>개인정보는 내 컴퓨터에서 가립니다</strong>
+                  <span>전화번호, 주민등록번호, 이메일, 주소, 카드와 계좌 번호, 차량번호, 링크, 비밀번호, 호칭이 붙은 이름을 [전화번호]처럼 바꿉니다.</span>
+                </li>
+                <li>
+                  <strong>민감한 글은 따로 허락받습니다</strong>
+                  <span>건강·정치·종교처럼 민감할 수 있는 글은 내가 허락해야 보냅니다.</span>
+                </li>
+              </ul>
             </div>
-            <div>
-              <h3>기본은 꺼짐</h3>
-              <p>기부는 대화마다 내가 켭니다. 켜지 않으면 아무것도 나가지 않습니다.</p>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="shots/consent.webp" width="1400" height="1400" alt="기부를 켜기 전에 확인하세요 화면. 왼쪽은 원래 대화, 오른쪽은 서버로 갈 것이고 AI 답변에는 보내지 않음이라고 적혀 있다." loading="lazy" decoding="async" />
+            <figcaption>처음 기부를 켤 때 나오는 화면</figcaption>
+          </figure>
+          </article>
+
+          <article class="feature flip">
+            <div class="feature-text">
+              <span class="feature-num">02</span>
+              <h2>24시간 기다렸다가,<br />내가 눌러야 나갑니다</h2>
+              <p>
+                거른 글은 바로 가지 않고 대기 목록에 쌓입니다. 서버로 갈 내용을 그대로 읽어 보고,
+                원하지 않는 글은 지울 수 있습니다.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>대기 중에는 내 컴퓨터에만 있습니다</strong>
+                  <span>대화의 기부를 끄면 그 대화의 대기분도 지워집니다.</span>
+                </li>
+                <li>
+                  <strong>보내기는 내가 누릅니다</strong>
+                  <span>누르기 전에는 아무것도 나가지 않습니다.</span>
+                </li>
+                <li>
+                  <strong>보낸 뒤에도 철회할 수 있습니다</strong>
+                  <span>항목마다, 또는 이 기기에서 보낸 것 전부를 지워 달라고 요청합니다.</span>
+                </li>
+              </ul>
             </div>
-            <div>
-              <h3>언제든 철회</h3>
-              <p>보낸 뒤에도 지워 달라고 할 수 있습니다.</p>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="shots/queue.webp" width="1600" height="684" alt="설정의 데이터 기부 화면. 보내기 전 대기 중인 글 한 건에 건강 표시와 가려진 이메일이 보이고 보내도 됨, 지우기 단추가 있다." loading="lazy" decoding="async" />
+            <figcaption>설정 → 데이터 기부</figcaption>
+          </figure>
+          </article>
+
+          <article class="feature" id="connect">
+            <div class="feature-text">
+              <span class="feature-num">03</span>
+              <h2>쓰던 AI,<br />쓰던 구독 그대로</h2>
+              <p>
+                두레온은 AI를 다시 팔지 않습니다. 각 회사의 공식 프로그램을 내 컴퓨터에서 그대로
+                실행합니다.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>공식 프로그램을 그대로</strong>
+                  <span>Codex, Claude Code, Antigravity를 고치지 않고 실행합니다. 로그인은 그 프로그램이 여는 각 회사의 화면에서 내가 직접 합니다.</span>
+                </li>
+                <li>
+                  <strong>요금은 쓰던 그대로</strong>
+                  <span>쓰던 구독과 요금제가 그대로 적용됩니다. 두레온은 무료이고, 중간에서 요금을 받거나 이용권을 다시 팔지 않습니다.</span>
+                </li>
+                <li>
+                  <strong>소스 코드 공개</strong>
+                  <span>MIT 라이선스로 공개합니다. 무엇을 모으고 무엇을 보내는지 코드로 확인할 수 있습니다.</span>
+                </li>
+              </ul>
+              <p class="feature-links">
+                <a href="ai-services.html">AI 서비스와 약관</a>
+                <a data-href="sourceUrl">소스 코드</a>
+              </p>
             </div>
-          </div>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="shots/connect.webp" width="1400" height="1117" alt="두레온 시작 화면. Codex는 준비됨, Claude는 로그인 단추가 있고 데이터 기부는 꺼진 채로 시작한다고 적혀 있다." loading="lazy" decoding="async" />
+            <figcaption>처음 실행하면 나오는 화면. 화면은 17개 언어로 볼 수 있습니다</figcaption>
+          </figure>
+          </article>
         </div>
       </section>
 
@@ -135,11 +209,11 @@
         <div class="wrap">
           <div class="section-head">
             <h2>나가는 것, 남는 것</h2>
-            <p class="lede">오른쪽 카드에 있는 것만 내 컴퓨터를 떠납니다.</p>
+            <p class="lede">오른쪽 칸에 있는 것만 내 컴퓨터를 떠납니다.</p>
           </div>
-          <div class="split">
+          <div class="ledger">
             <div>
-              <h3>내 컴퓨터에 남는 것</h3>
+              <h3><i></i>내 컴퓨터에 남는 것</h3>
               <ul>
                 <li>AI의 답변</li>
                 <li>AI가 만든 코드와 실행 결과</li>
@@ -160,7 +234,7 @@
               </ul>
             </div>
             <div class="col-give">
-              <h3>보태는 것</h3>
+              <h3><i></i>보태는 것</h3>
               <ul>
                 <li>
                   내가 직접 친 글
@@ -192,31 +266,20 @@
             <h2>네 단계를 거쳐야 나갑니다</h2>
             <p class="lede">어느 단계에서든 멈출 수 있습니다.</p>
           </div>
-          <ol class="steps">
+          <ol class="flow">
             <li>
-              <span class="num">1</span>
               <h3>켜기</h3>
               <p>대화마다 내가 켭니다. 처음 켤 때 무엇이 나가는지 내 대화로 보여 줍니다.</p>
             </li>
             <li>
-              <span class="num">2</span>
               <h3>거르기</h3>
-              <p>
-                내 컴퓨터 안에서 AI 답변과 붙여 넣은 글을 빼고, 전화번호, 주민등록번호, 이메일,
-                주소, 카드와 계좌 번호, 차량번호, 링크, 비밀번호, 호칭이 붙은 이름을 가립니다.
-                건강·정치·종교처럼 민감할 수 있는 글은 내가 허락해야 보냅니다.
-              </p>
+              <p>내 컴퓨터 안에서 AI 답변과 붙여 넣은 글을 빼고 개인정보를 가립니다.</p>
             </li>
             <li>
-              <span class="num">3</span>
               <h3>기다리기</h3>
-              <p>
-                24시간 동안 대기합니다. 그동안 내용을 보고 지울 수 있습니다. 대화의 기부를 끄면 그
-                대화의 대기분도 지워집니다.
-              </p>
+              <p>24시간 동안 대기합니다. 그동안 내용을 보고 지울 수 있습니다.</p>
             </li>
             <li>
-              <span class="num">4</span>
               <h3>보내기</h3>
               <p>내가 보내기를 눌러야 갑니다. 보낸 뒤에도 철회할 수 있습니다.</p>
             </li>
@@ -229,45 +292,6 @@
               주세요. 회사 저장소 같은 폴더는 설정에서 기부 제외로 정해 둘 수 있습니다. 다른
               사람의 개인정보나 회사 비밀이 있는 대화에서는 기부를 켜지 마세요.
             </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="connect" class="soft">
-        <div class="wrap">
-          <div class="section-head">
-            <h2>쓰던 AI, 쓰던 구독 그대로</h2>
-            <p class="lede">
-              두레온은 AI를 다시 팔지 않습니다. 각 회사의 공식 프로그램을 내 컴퓨터에서 그대로
-              실행합니다.
-            </p>
-          </div>
-          <div class="three">
-            <div>
-              <h3>공식 프로그램을 그대로</h3>
-              <p>
-                Codex, Claude Code, Antigravity를 고치지 않고 실행합니다. 로그인은 그 프로그램이
-                여는 각 회사의 화면에서 내가 직접 합니다.
-              </p>
-            </div>
-            <div>
-              <h3>요금은 쓰던 그대로</h3>
-              <p>
-                쓰던 구독과 요금제가 그대로 적용됩니다. 두레온은 무료이고, 중간에서 요금을 받거나
-                이용권을 다시 팔지 않습니다.
-              </p>
-            </div>
-            <div>
-              <h3>소스 코드 공개</h3>
-              <p>
-                MIT 라이선스로 공개합니다. 무엇을 모으고 무엇을 보내는지 코드로 확인할 수
-                있습니다.
-              </p>
-            </div>
-          </div>
-          <div class="more">
-            <a class="button quiet" href="ai-services.html">AI 서비스와 약관</a>
-            <a class="button quiet" data-href="sourceUrl">소스 코드</a>
           </div>
         </div>
       </section>
@@ -394,8 +418,9 @@
             <details>
               <summary>설치할 때 Windows가 경고를 띄웁니다.</summary>
               <p>
-                베타는 아직 코드 서명 전이라 Windows가 "알 수 없는 게시자"라고 표시합니다. 아래
-                SHA-256 값으로 받은 파일이 같은 파일인지 확인할 수 있습니다.
+                베타는 아직 코드 서명 전이라 Windows가 "알 수 없는 게시자"라고 표시합니다. 경고 창에서
+                "추가 정보"를 누르면 "실행" 단추가 나옵니다. <a href="#install">설치 방법</a>에 적은 SHA-256 값으로
+                받은 파일이 같은 파일인지 확인할 수 있습니다.
               </p>
             </details>
           </div>
@@ -404,8 +429,8 @@
 
       <section id="download" class="soft">
         <div class="wrap">
-          <div class="section-head center">
-            <h2>베타 내려받기</h2>
+          <div class="section-head">
+            <h2>내려받기</h2>
             <p class="lede">무료입니다. 기부는 꺼진 채로 시작합니다.</p>
           </div>
           <div class="note gap-bottom" data-unless="collectorOpen">
@@ -416,63 +441,62 @@
               페이지에서 알리고 새 버전을 올립니다. 그때까지 내 글은 내 컴퓨터를 떠나지 않습니다.
             </p>
           </div>
-          <div class="platforms">
-            <article class="platform" data-os="win">
-              <header>
-                <h3>Windows</h3>
-                <span class="tag give here">이 컴퓨터</span>
-              </header>
-              <p>0.1.14 베타 · 64비트</p>
-              <div class="platform-actions">
-                <a
-                  class="button"
-                  data-href="downloadWinUrl"
-                  data-ready="설치 파일 받기"
-                  data-pending="곧 공개합니다"
-                  >곧 공개합니다</a
-                >
+          <div class="dl-grid">
+            <div class="dl-files">
+              <div class="getfile light">
+              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="곧 공개합니다">
+                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
+                <span class="getfile-name">
+                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
+                  <small>Windows 10·11 · 64비트 · <span data-text="downloadWinSize">213MB</span></small>
+                </span>
+                <span class="getfile-cta"><span data-cta>내려받기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
+              </a>
               </div>
-              <dl>
-                <dt>SHA-256</dt>
-                <dd><code data-text="downloadWinSha256"></code><span data-fallback>공개할 때 적습니다</span></dd>
-              </dl>
-            </article>
-            <article class="platform" data-os="mac">
-              <header>
-                <h3>macOS</h3>
-                <span class="tag give here">이 컴퓨터</span>
-              </header>
-              <p>준비 중 · Apple 실리콘, Intel</p>
-              <div class="platform-actions">
-                <a
-                  class="button"
-                  data-href="downloadMacArmUrl"
-                  data-ready="Apple 실리콘용 받기"
-                  data-pending="Apple 실리콘용 준비 중"
-                  >Apple 실리콘용 준비 중</a
-                >
-                <a
-                  class="button quiet"
-                  data-href="downloadMacIntelUrl"
-                  data-ready="Intel용 받기"
-                  data-pending="Intel용 준비 중"
-                  >Intel용 준비 중</a
-                >
+              <div class="dl-hash">
+                <div class="dl-hash-head">
+                  <span>SHA-256</span>
+                  <button class="copy" type="button" data-copy="downloadWinSha256" data-done="복사했습니다">복사</button>
+                </div>
+                <code data-text="downloadWinSha256"></code><span data-fallback>공개할 때 적습니다</span>
+                <span>받은 파일이 같은 파일인지 PowerShell에서 확인할 수 있습니다.</span>
+                <pre><code>Get-FileHash .\<span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span></code></pre>
               </div>
-              <dl>
-                <dt>SHA-256 · Apple 실리콘</dt>
-                <dd><code data-text="downloadMacArmSha256"></code><span data-fallback>공개할 때 적습니다</span></dd>
-                <dt>SHA-256 · Intel</dt>
-                <dd><code data-text="downloadMacIntelSha256"></code><span data-fallback>공개할 때 적습니다</span></dd>
-              </dl>
-            </article>
-          </div>
-          <div class="download-foot">
-            <p class="hero-note">업데이트는 자동으로 하지 않습니다. 새 버전은 이 페이지에서 받습니다.</p>
-            <div class="hero-actions">
-              <a class="button quiet" data-href="sourceUrl">소스 코드</a>
-              <a class="button quiet" href="privacy.html">개인정보 처리방침</a>
-              <a class="button quiet" href="terms.html">이용약관</a>
+              <div class="dl-other">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M8.5 20h7M12 16.500V20"/></svg>
+                <span><strong>macOS</strong>Apple 실리콘, Intel</span>
+                <span>
+                  <a data-href="downloadMacArmUrl" data-ready="Apple 실리콘용 받기" data-pending="준비 중">준비 중</a>
+                  <a data-href="downloadMacIntelUrl" data-ready="Intel용 받기"></a>
+                </span>
+              </div>
+              <p class="dl-links">
+                <span>업데이트는 자동으로 하지 않습니다. 새 버전은 이 페이지에서 받습니다.</span>
+                <a data-href="sourceUrl">소스 코드</a>
+                <a href="privacy.html">개인정보 처리방침</a>
+                <a href="terms.html">이용약관</a>
+              </p>
+            </div>
+            <div id="install">
+              <h3 class="dl-title">설치하고 시작하기</h3>
+              <ol class="install">
+                <li>
+                  <strong>설치 파일을 받아 실행합니다</strong>
+                  <span>Windows 10·11 64비트에서 됩니다. 관리자 권한은 필요하지 않습니다.</span>
+                </li>
+                <li>
+                  <strong>Windows가 경고를 띄우면</strong>
+                  <span>베타는 아직 코드 서명 전이라 "알 수 없는 게시자"로 표시됩니다. <kbd>추가 정보</kbd>를 누른 뒤 <kbd>실행</kbd>을 누릅니다.</span>
+                </li>
+                <li>
+                  <strong>쓰던 AI에 로그인합니다</strong>
+                  <span>각 AI의 공식 프로그램이 여는 화면에서 쓰던 구독 계정으로 로그인합니다.</span>
+                </li>
+                <li>
+                  <strong>기부는 원할 때 켭니다</strong>
+                  <span>대화 화면 오른쪽 위의 기부 켜기를 누르기 전에는 아무것도 모으지 않습니다.</span>
+                </li>
+              </ol>
             </div>
           </div>
         </div>
@@ -481,25 +505,44 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <nav aria-label="바닥 메뉴">
-          <a href="terms.html">이용약관</a>
-          <a href="privacy.html">개인정보 처리방침</a>
-          <a href="security.html">보안</a>
-          <a href="ai-services.html">AI 서비스와 약관</a>
-          <a href="partners.html">협력·투자</a>
-          <a href="en/index.html" hreflang="en" lang="en">English</a>
-          <a href="en/operators.html" hreflang="en" lang="en">For other countries</a>
-          <a data-href="contactEmail">문의</a>
-        </nav>
-        <p><span data-text="operator"></span></p>
-        <p>
-          <span>두레온의 기부 방식은 특허출원(심사 중)입니다.</span> <span data-text="patentApplication"></span>
-        </p>
-        <p>
-          두레온은 T3 Code(MIT 라이선스)를 바탕으로 만든 비공식 포크이며, T3 Code를 만든 쪽과
-          관련이 없습니다. Codex, Claude, Gemini, Antigravity, Copilot 등은 각 회사의 상표이고,
-          두레온은 이 회사들과 제휴하거나 승인받은 제품이 아닙니다.
-        </p>
+        <div class="foot-cols">
+          <div class="foot-brand">
+            <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z" /></svg>두레온</a>
+            <p>내가 직접 쓴 글만 우리말 AI에 보태는 데스크톱 앱입니다.</p>
+          </div>
+          <nav aria-label="제품">
+            <h2>제품</h2>
+            <a href="index.html#download">내려받기</a>
+            <a href="index.html#features">기능</a>
+            <a href="index.html#faq">자주 묻는 질문</a>
+            <a data-href="sourceUrl">소스 코드</a>
+          </nav>
+          <nav aria-label="약관과 정책">
+            <h2>약관·정책</h2>
+            <a href="terms.html">이용약관</a>
+            <a href="privacy.html">개인정보 처리방침</a>
+            <a href="ai-services.html">AI 서비스와 약관</a>
+            <a href="security.html">보안</a>
+          </nav>
+          <nav aria-label="더 보기">
+            <h2>더 보기</h2>
+            <a href="partners.html">협력·투자</a>
+            <a href="en/index.html" hreflang="en" lang="en">English</a>
+            <a href="en/operators.html" hreflang="en" lang="en">For other countries</a>
+            <a data-href="contactEmail">문의</a>
+          </nav>
+        </div>
+        <div class="foot-legal">
+          <p><span data-text="operator"></span></p>
+          <p>
+            <span>두레온의 기부 방식은 특허출원(심사 중)입니다.</span> <span data-text="patentApplication"></span>
+          </p>
+          <p>
+            두레온은 T3 Code(MIT 라이선스)를 바탕으로 만든 비공식 포크이며, T3 Code를 만든 쪽과
+            관련이 없습니다. Codex, Claude, Gemini, Antigravity, Copilot 등은 각 회사의 상표이고,
+            두레온은 이 회사들과 제휴하거나 승인받은 제품이 아닙니다.
+          </p>
+        </div>
       </div>
     </footer>
     <script src="site.js"></script>

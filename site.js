@@ -1,10 +1,16 @@
 // 게시 전에 채우는 값. 비어 있는 값을 쓰는 링크와 문구는 화면에 나오지 않는다.
 // 한국어 페이지와 영문 페이지(en/)가 이 파일 하나를 함께 쓴다.
 const SITE = {
+  // 내려받기 카드에 보이는 판 이름. 영문 쪽은 versionEn을 쓴다.
+  version: "0.1.14 베타",
+  versionEn: "0.1.14 beta",
+  // Windows 설치 파일의 이름과 크기(사람이 읽는 표기). 새 판을 올릴 때 주소·해시와 함께 고친다.
+  downloadWinFile: "Dureon-0.1.14-x64.exe",
+  downloadWinSize: "213MB",
   // Windows 설치 파일(.exe)을 올린 주소와 그 파일의 SHA-256.
   // 주소가 비어 있으면 내려받기 단추가 "곧 공개합니다"로 나온다.
-  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.2/Dureon-0.1.14-x64.exe",
-  downloadWinSha256: "807d1f45d2c5980b7ce69a20f0c556589fddcd10773b85625bfb34ce1b363bd7",
+  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.3/Dureon-0.1.14-x64.exe",
+  downloadWinSha256: "28d8ba8e9ceba9e1596fd3bf222a2727be08dd7cca71df83a7576da761822adb",
   // macOS 설치 파일(.dmg)을 올린 주소와 SHA-256. Apple 실리콘용과 Intel용을 따로 적는다.
   // 주소가 비어 있으면 단추가 "준비 중"으로 나온다.
   downloadMacArmUrl: "",
@@ -40,6 +46,15 @@ const SITE = {
 };
 
 SITE.securityEmail ||= SITE.contactEmail;
+// 영문 쪽(<html lang="en">)에서는 판 이름을 영문 표기로 보여 준다.
+if (document.documentElement.lang === "en") SITE.version = SITE.versionEn;
+
+// 방문자의 컴퓨터. 휴대폰과 태블릿은 ""이다(iPad는 Mac으로 보고되므로 터치로 가린다).
+const platform = navigator.userAgentData?.platform ?? navigator.platform ?? "";
+const handheld =
+  navigator.userAgentData?.mobile ??
+  (/Android|iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.maxTouchPoints > 1);
+const os = handheld ? "" : /mac/i.test(platform) ? "mac" : /win/i.test(platform) ? "win" : "";
 
 for (const link of document.querySelectorAll("[data-href]")) {
   const value = SITE[link.dataset.href];
@@ -57,6 +72,53 @@ for (const link of document.querySelectorAll("[data-href]")) {
   }
 }
 
+// 내려받기 파일 카드. 주소가 있으면 카드 전체가 그 파일로 가는 링크가 되고,
+// 없으면 단추 글자만 data-pending으로 바꾸고 누를 수 없게 한다.
+for (const card of document.querySelectorAll("[data-getfile]")) {
+  const value = SITE[card.dataset.getfile];
+  if (value) {
+    card.setAttribute("href", value);
+  } else {
+    card.setAttribute("aria-disabled", "true");
+    const cta = card.querySelector("[data-cta]");
+    if (cta) cta.textContent = card.dataset.pending;
+  }
+}
+
+// 머리글의 내려받기 단추. Windows에서는 누르면 바로 설치 파일을 받고,
+// 다른 컴퓨터와 휴대폰에서는 원래 링크(내려받기 구역)로 간다.
+if (os === "win" && SITE.downloadWinUrl) {
+  for (const button of document.querySelectorAll("[data-download]")) {
+    button.dataset.section = button.getAttribute("href");
+    button.setAttribute("href", SITE.downloadWinUrl);
+  }
+}
+// 파일을 받기 시작하면 설치 방법이 보이는 곳으로 옮겨 준다(첫 화면에서만).
+for (const link of document.querySelectorAll("[data-download], [data-getfile]")) {
+  link.addEventListener("click", () => {
+    if (link.getAttribute("href") !== SITE.downloadWinUrl) return;
+    if (document.getElementById("install")) setTimeout(() => (location.hash = "#install"), 400);
+  });
+}
+
+// 휴대폰과 태블릿에서는 설치 파일이 컴퓨터용이라는 안내를 보여 준다.
+if (handheld) for (const node of document.querySelectorAll("[data-handheld]")) node.hidden = false;
+
+// 복사 단추: data-copy에 적힌 값을 클립보드에 넣고 잠깐 "복사했습니다"로 바꾼다.
+for (const button of document.querySelectorAll("[data-copy]")) {
+  const value = SITE[button.dataset.copy];
+  if (!value || !navigator.clipboard) {
+    button.hidden = true;
+    continue;
+  }
+  const label = button.textContent;
+  button.addEventListener("click", async () => {
+    await navigator.clipboard.writeText(value);
+    button.textContent = button.dataset.done;
+    setTimeout(() => (button.textContent = label), 1600);
+  });
+}
+
 // data-unless에 적힌 값이 채워지면(참이면) 그 안내를 숨긴다.
 for (const node of document.querySelectorAll("[data-unless]")) {
   if (SITE[node.dataset.unless]) node.hidden = true;
@@ -72,15 +134,4 @@ for (const node of document.querySelectorAll("[data-text]")) {
   } else {
     node.hidden = true;
   }
-}
-
-// 방문자의 컴퓨터에 맞는 내려받기 카드를 앞에 두고 표시한다.
-// 휴대폰과 태블릿은 어느 쪽도 표시하지 않는다(iPad는 Mac으로 보고되므로 터치로 가린다).
-const platform = navigator.userAgentData?.platform ?? navigator.platform ?? "";
-const handheld =
-  navigator.userAgentData?.mobile ??
-  (/Android|iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.maxTouchPoints > 1);
-const os = handheld ? "" : /mac/i.test(platform) ? "mac" : /win/i.test(platform) ? "win" : "";
-for (const card of document.querySelectorAll("[data-os]")) {
-  card.classList.toggle("current", card.dataset.os === os);
 }

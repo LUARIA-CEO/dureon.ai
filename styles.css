@@ -3,7 +3,7 @@
 :root {
   color-scheme: light;
   --bg: #ffffff;
-  --soft: #f7f6f3;
+  --soft: #f6f6f3;
   --ink: #101114;
   --text: #2f3238;
   --muted: #666a72;
@@ -13,8 +13,8 @@
   --accent-soft: #fff1f4;
   --ok: #0f7a5a;
   --ok-soft: #edf8f3;
-  --radius: 1.25rem;
-  --radius-lg: 1.75rem;
+  --radius: 0.875rem;
+  --radius-lg: 1.125rem;
   --shadow: 0 1px 2px rgba(16, 17, 20, 0.04), 0 28px 64px -36px rgba(16, 17, 20, 0.28);
   --font-sans:
     "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
@@ -226,15 +226,15 @@ small {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-height: 3rem;
-  padding: 0.75rem 1.5rem;
-  border-radius: 999px;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.625rem;
   border: 1px solid var(--ink);
   background: var(--ink);
   color: #fff;
   font: inherit;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.9375rem;
   letter-spacing: -0.01em;
   text-decoration: none;
   cursor: pointer;
@@ -274,9 +274,15 @@ small {
 
 .nav .button {
   min-height: 2.5rem;
-  padding: 0.45rem 1.1rem;
+  padding: 0.45rem 0.95rem;
   font-size: 0.9375rem;
   color: #fff;
+}
+
+.button svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
 }
 
 .nav .button:hover {
@@ -295,7 +301,7 @@ small {
   min-height: 2.5rem;
   padding: 0.3rem 0.8rem;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 0.625rem;
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--text);
@@ -359,7 +365,7 @@ section.dark h3 {
 /* 첫 화면 */
 .hero {
   padding-top: clamp(3.5rem, 9vw, 7rem);
-  background: radial-gradient(64rem 30rem at 50% -8rem, #ffecf0 0%, rgba(255, 236, 240, 0) 68%);
+  background: linear-gradient(180deg, #fbfaf8 0%, #ffffff 70%);
 }
 
 .hero-copy {
@@ -1062,44 +1068,81 @@ td code {
 
 /* 바닥글 */
 .site-footer {
-  padding-block: 2.5rem 3.5rem;
+  padding-block: clamp(2.5rem, 6vw, 4rem) 3rem;
   border-top: 1px solid var(--line);
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.7;
   color: var(--muted);
 }
 
 .site-footer .wrap {
   display: grid;
-  gap: 1rem;
+  gap: 2.5rem;
 }
 
-.site-footer p {
-  max-width: 48rem;
+.foot-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+  gap: 2rem;
 }
 
-/* 운영자 이름을 아직 넣지 않았으면 빈 줄을 남기지 않는다. */
-.site-footer p:has(> [hidden]:only-child) {
-  display: none;
+.foot-brand {
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  max-width: 18rem;
 }
 
-.site-footer nav {
-  display: flex;
-  gap: 0 1.5rem;
-  flex-wrap: wrap;
-  font-size: 0.875rem;
-  font-weight: 500;
+.foot-cols nav {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
 }
 
-.site-footer nav a {
-  padding-block: 0.5rem;
+.foot-cols h2 {
+  margin-bottom: 0.3rem;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+.foot-cols nav a {
+  width: fit-content;
   color: var(--text);
   text-decoration: none;
 }
 
-.site-footer nav a:hover {
+.foot-cols nav a:hover {
   color: var(--ink);
   text-decoration: underline;
+}
+
+.foot-legal {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.8125rem;
+}
+
+.foot-legal p {
+  max-width: 52rem;
+}
+
+/* 운영자 이름을 아직 넣지 않았으면 빈 줄을 남기지 않는다. */
+.foot-legal p:has(> [hidden]:only-child) {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .foot-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .foot-brand {
+    grid-column: 1 / -1;
+  }
 }
 
 /* 영문 페이지: 낱말 단위 줄바꿈 */

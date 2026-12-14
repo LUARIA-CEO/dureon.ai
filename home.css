@@ -1,0 +1,765 @@
+/* 첫 화면(index.html, en/index.html) 전용 스타일. 공통 값과 머리글·바닥글은 styles.css에 있다.
+   구성: 첫 화면(내려받기 파일 카드 + 앱 화면) → 기능 세 줄(앱 화면과 함께) → 나가는 것/남는 것
+   → 기부 순서 → 우리말 데이터 → 질문 → 내려받기와 설치. */
+
+/* ── 첫 화면 ─────────────────────────────────────────────── */
+.top {
+  padding-block: clamp(2.5rem, 6vw, 4.75rem) clamp(3rem, 7vw, 5.5rem);
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, #fbfaf8 0%, #ffffff 62%);
+}
+
+/* 첫 화면은 앱 화면을 크게 보여 주려고 다른 쪽보다 조금 넓게 잡는다. */
+.home .wrap:not(.narrow) {
+  width: min(74rem, 100%);
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 27rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 4.5vw, 4rem);
+}
+
+.top-copy {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.top h1 {
+  font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+  line-height: 1.16;
+  letter-spacing: -0.038em;
+}
+
+/* 영문 제목은 길어서 조금 작게 잡는다. */
+.latin .top h1 {
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+.top .lede {
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--text);
+}
+
+.eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--muted);
+}
+
+.eyebrow .chip {
+  padding: 0.16rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 내려받기 파일 카드: 파일 이름, 대상, 크기가 한눈에 보이고 카드 전체가 단추다. */
+.getfile {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.getfile-main {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.8rem 0.8rem 0.8rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 0.875rem;
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 14px 30px -18px rgba(16, 17, 20, 0.55);
+  transition:
+    background 0.15s ease,
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.getfile-main:hover {
+  background: #1d1f24;
+  transform: translateY(-1px);
+  box-shadow: 0 18px 34px -18px rgba(16, 17, 20, 0.6);
+}
+
+.getfile-main:active {
+  transform: translateY(0);
+}
+
+.getfile-icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.625rem;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.getfile-icon svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.getfile-name {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.getfile-name strong {
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.getfile-name small {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.getfile-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border-radius: 0.625rem;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.getfile-cta svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.getfile-main[aria-disabled="true"] {
+  border-color: var(--line);
+  background: var(--soft);
+  color: var(--muted);
+  box-shadow: none;
+  cursor: default;
+  transform: none;
+}
+
+.getfile-main[aria-disabled="true"] .getfile-icon {
+  background: rgba(16, 17, 20, 0.06);
+}
+
+.getfile-main[aria-disabled="true"] .getfile-name small {
+  color: var(--muted);
+}
+
+.getfile-main[aria-disabled="true"] .getfile-cta {
+  background: transparent;
+  color: var(--muted);
+}
+
+.getfile-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.getfile-meta a {
+  color: var(--text);
+}
+
+/* 밝은 바탕에 놓는 파일 카드(내려받기 구역) */
+.getfile.light .getfile-main {
+  border-color: var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.getfile.light .getfile-main:hover {
+  border-color: var(--ink);
+  transform: none;
+}
+
+.getfile.light .getfile-icon {
+  background: var(--soft);
+}
+
+.getfile.light .getfile-name small {
+  color: var(--muted);
+}
+
+.getfile.light .getfile-cta {
+  background: var(--ink);
+  color: #fff;
+}
+
+.getfile.light .getfile-main[aria-disabled="true"] .getfile-cta {
+  background: transparent;
+  color: var(--muted);
+}
+
+/* 휴대폰으로 들어온 사람에게: 설치 파일은 컴퓨터용이라고 알린다. */
+.getfile-handheld {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.top-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--text);
+}
+
+.top-facts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.top-facts svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  color: var(--ok);
+}
+
+/* 앱 창 틀: 실제 앱 화면을 창 모양으로 감싼다. */
+.window {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #d9d7d1;
+  border-radius: 0.75rem;
+  background: #fbfbfa;
+  box-shadow:
+    0 1px 2px rgba(16, 17, 20, 0.05),
+    0 34px 70px -34px rgba(16, 17, 20, 0.38);
+}
+
+.window-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 2rem;
+  padding-left: 0.8rem;
+  border-bottom: 1px solid #e9e7e2;
+  background: #f3f2ef;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.window-bar span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.window-bar span:first-child svg {
+  width: 0.8rem;
+  height: 0.8rem;
+  color: var(--accent);
+}
+
+.window-bar .ctl {
+  display: flex;
+  height: 100%;
+}
+
+.window-bar .ctl i {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 100%;
+}
+
+.window-bar .ctl svg {
+  width: 0.65rem;
+  height: 0.65rem;
+  color: #8a8d94;
+}
+
+.window img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 첫 화면의 앱 창은 오른쪽으로 넉넉히 뻗어 화면 가장자리에서 잘린다. */
+.top-shot {
+  width: 56rem;
+  max-width: none;
+}
+
+/* ── 함께 쓰는 AI 한 줄 ─────────────────────────────────── */
+.works {
+  padding-block: 1.4rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.works .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.75rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.works ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.works li small {
+  margin-left: 0.3rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* ── 기능: 글과 앱 화면을 번갈아 놓는다 ─────────────────── */
+.features {
+  display: grid;
+  gap: clamp(4rem, 9vw, 7.5rem);
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.feature.flip {
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+
+.feature.flip > .feature-text {
+  order: 2;
+}
+
+.feature-text {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.feature-text h2 {
+  font-size: clamp(1.55rem, 2.7vw, 2.1rem);
+  line-height: 1.26;
+}
+
+.feature-text > p {
+  color: var(--text);
+}
+
+.feature-num {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.feature-list {
+  display: grid;
+  gap: 0;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.feature-list li {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.feature-list strong {
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.feature-list span {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.feature-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.feature figure figcaption {
+  padding: 0.6rem 0.9rem;
+  border-top: 1px solid #e9e7e2;
+  background: #f7f6f3;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* ── 나가는 것, 남는 것: 두 칸 목록 ─────────────────────── */
+.ledger {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.ledger > div {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.ledger > div + div {
+  border-left: 1px solid var(--line);
+}
+
+.ledger h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.9rem;
+}
+
+.ledger h3 i {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #b9bbc0;
+}
+
+.ledger .col-give h3 i {
+  background: var(--accent);
+}
+
+.ledger ul {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ledger li {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 550;
+}
+
+.ledger li small {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* ── 기부 순서: 번호가 한 줄로 이어진다 ─────────────────── */
+.flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: flow;
+}
+
+.flow li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 2.4rem 1.5rem 0 0;
+  counter-increment: flow;
+}
+
+.flow li::before {
+  content: "";
+  position: absolute;
+  top: 0.8rem;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--line);
+}
+
+.flow li::after {
+  content: counter(flow);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 650;
+}
+
+.flow p {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* ── 내려받기와 설치 ─────────────────────────────────────── */
+.dl-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.dl-files {
+  display: grid;
+  gap: 1rem;
+}
+
+.dl-hash {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--bg);
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.dl-hash-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dl-hash code {
+  padding: 0;
+  background: none;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.dl-hash pre code {
+  color: inherit;
+}
+
+.dl-hash pre {
+  margin: 0.25rem 0 0;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.5rem;
+  font-size: 0.78rem;
+}
+
+.copy {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copy:hover {
+  border-color: var(--ink);
+}
+
+.dl-other {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.8rem 1rem;
+  border: 1px dashed #d4d2cc;
+  border-radius: 0.875rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.dl-other svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.dl-other strong {
+  display: block;
+  color: var(--text);
+  font-size: 0.9375rem;
+}
+
+.dl-other a[aria-disabled="true"] {
+  text-decoration: none;
+}
+
+.dl-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.install {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: install;
+  border-top: 1px solid var(--line);
+}
+
+.install li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.15rem 0.75rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  counter-increment: install;
+}
+
+.install li::before {
+  content: counter(install);
+  grid-row: span 2;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.install strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.install span {
+  grid-column: 2;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.install kbd {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  background: var(--bg);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.dl-title {
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+
+/* ── 좁은 화면 ───────────────────────────────────────────── */
+@media (max-width: 1000px) {
+  .top-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .top-copy {
+    max-width: 34rem;
+  }
+
+  .top-shot {
+    width: 100%;
+  }
+
+  .feature,
+  .feature.flip,
+  .dl-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature.flip > .feature-text {
+    order: 0;
+  }
+
+  .flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .ledger {
+    grid-template-columns: 1fr;
+  }
+
+  .ledger > div + div {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .flow {
+    grid-template-columns: 1fr;
+  }
+
+  .getfile-main {
+    grid-template-columns: auto minmax(0, 1fr);
+    padding: 0.8rem;
+  }
+
+  .getfile-cta {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+
+  /* 휴대폰에서는 창 틀의 단추를 빼고 그림을 조금 넓게 보여 준다. */
+  .window-bar .ctl {
+    display: none;
+  }
+}

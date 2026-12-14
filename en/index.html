@@ -29,8 +29,9 @@
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
     <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../home.css" />
   </head>
-  <body class="latin">
+  <body class="latin home">
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap">
@@ -44,93 +45,168 @@
           Dureon
         </a>
         <nav class="nav" aria-label="Main">
+          <a href="#features">Features</a>
           <a href="#what">What is sent</a>
           <a href="#how">How it works</a>
-          <a href="#connect">Your AI</a>
           <a href="#faq">FAQ</a>
           <a href="partners.html">Partners</a>
           <a class="lang" href="../index.html" hreflang="ko" lang="ko"
             ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" /></svg
             >한국어</a
           >
-          <a class="button" href="#download">Download</a>
+          <a class="button" href="#download" data-download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg>Download</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero">
-        <div class="wrap">
-          <div class="hero-copy">
-            <p class="kicker">Data donation, started in Korea</p>
+      <section class="top">
+        <div class="wrap top-grid">
+          <div class="top-copy">
+            <p class="eyebrow"><span class="chip" data-text="version">0.1.14 beta</span>For Windows · Free · Open source</p>
             <h1>The words you write to AI can teach AI your language</h1>
-            <p class="lede">Dureon sends only what you wrote. The AI's answers stay on your computer.</p>
-            <div class="hero-actions">
-              <a class="button" href="#download">Get the beta</a>
-              <a class="button quiet" href="#what">What is sent?</a>
+            <p class="lede">
+              Dureon is a desktop app for Codex, Claude Code and other AI agents, on the
+              subscriptions you already have. In conversations where you turn donation on, it
+              sends only what you typed yourself. The AI's answers stay on your computer.
+            </p>
+            <div class="getfile">
+              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="Coming soon">
+                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
+                <span class="getfile-name">
+                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
+                  <small>Windows 10/11 · 64-bit · <span data-text="downloadWinSize">213MB</span></small>
+                </span>
+                <span class="getfile-cta"><span data-cta>Download</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg></span>
+              </a>
+              <p class="getfile-meta">
+                <span>macOS in preparation</span>
+                <a href="#install">Install steps and SHA-256</a>
+                <a data-href="sourceUrl">Source code</a>
+              </p>
+              <p class="getfile-handheld" data-handheld hidden>The installer is for Windows computers. Open dureon.ai on your computer to download it.</p>
             </div>
-            <p class="hero-note">Free · Windows (macOS in preparation) · Donation starts switched off</p>
+            <ul class="top-facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Donation starts switched off</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>24-hour wait before sending</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Withdraw any time</li>
+            </ul>
           </div>
+          <figure class="window top-shot">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="../shots/thread-en.webp" width="2240" height="1400" alt="A Dureon conversation. The header shows Donating, 1 waiting and Turn donation off." fetchpriority="high" />
+          </figure>
+        </div>
+      </section>
 
-          <div class="hero-visual">
-            <div
-              class="boundary"
-              role="img"
-              aria-label="An example conversation next to what would be sent to the server"
-            >
-              <div class="boundary-head">
-                <div>The conversation</div>
-                <div>What would be sent</div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">You</span>
-                  What is a dure, in one sentence?
-                </div>
-                <div class="given">
-                  <span class="tags"><span class="tag give">Written by you</span></span>
-                  What is a dure, in one sentence?
-                </div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">AI</span>
-                  A dure was a Korean village group that pooled its labour for farm work.
-                </div>
-                <div class="kept">Not sent</div>
-              </div>
-              <div class="boundary-row">
-                <div>
-                  <span class="who">You</span>
-                  How is it different from pumasi? My number is 010-1234-5678.
-                </div>
-                <div class="given">
-                  <span class="tags"><span class="tag give">Written by you</span></span>
-                  How is it different from pumasi? My number is <mark>[phone]</mark>.
-                </div>
-              </div>
-              <div class="boundary-foot">
-                <div>Stays on your computer</div>
-                <div>Leaves only when you press Send</div>
-              </div>
-            </div>
-          </div>
+      <div class="works">
+        <div class="wrap">
+          <span>Keep the AI you use</span>
+          <ul>
+            <li>Codex</li>
+            <li>Claude Code</li>
+            <li>Antigravity</li>
+            <li>Other AI <small>connect only, no donation</small></li>
+          </ul>
+        </div>
+      </div>
 
-          <h2 class="sr-only">At a glance</h2>
-          <div class="points">
-            <div>
-              <h3>Keep the AI you use</h3>
-              <p>A desktop app for Codex, Claude Code and other AI agents, on the subscriptions you already have. Each AI's official program handles sign-in, and the app speaks 17 languages.</p>
+      <section id="features">
+        <div class="wrap features">
+          <article class="feature">
+            <div class="feature-text">
+              <span class="feature-num">01</span>
+              <h2>You see what would leave before anything does</h2>
+              <p>
+                The first time you turn donation on, the app builds an example from your own
+                conversation. The original is on the left, and what would go to the server is on
+                the right.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>Only what you typed yourself</strong>
+                  <span>The AI's answers, code the AI wrote, pasted text and attachments stay on your computer.</span>
+                </li>
+                <li>
+                  <strong>Personal details are masked on your computer</strong>
+                  <span>Phone numbers, resident registration numbers, e-mail and street addresses, card and account numbers, links and passwords are replaced with labels such as [phone]. Masking is built for Korean formats today.</span>
+                </li>
+                <li>
+                  <strong>Sensitive text needs your say-so</strong>
+                  <span>Text that may concern health, politics or religion is sent only if you allow it.</span>
+                </li>
+              </ul>
             </div>
-            <div>
-              <h3>Off by default</h3>
-              <p>You switch donation on per conversation. If you never do, nothing leaves.</p>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="../shots/consent-en.webp" width="1400" height="1400" alt="The Check before turning donation on dialog. The original conversation is on the left and what goes to the server on the right; AI answers are marked Not sent." loading="lazy" decoding="async" />
+            <figcaption>Shown the first time you turn donation on</figcaption>
+          </figure>
+          </article>
+
+          <article class="feature flip">
+            <div class="feature-text">
+              <span class="feature-num">02</span>
+              <h2>It waits 24 hours, and goes only when you press Send</h2>
+              <p>
+                Filtered text does not leave straight away. It sits in a queue where you can read
+                exactly what would go to the server and delete anything you would rather not send.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>While it waits, it is only on your computer</strong>
+                  <span>Turning donation off for a conversation also removes what that conversation has waiting.</span>
+                </li>
+                <li>
+                  <strong>You press Send</strong>
+                  <span>Nothing goes until you do.</span>
+                </li>
+                <li>
+                  <strong>You can withdraw afterwards</strong>
+                  <span>Ask for one item, or everything sent from this device, to be deleted.</span>
+                </li>
+              </ul>
             </div>
-            <div>
-              <h3>Withdraw any time</h3>
-              <p>After sending, you can still ask for it to be deleted.</p>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="../shots/queue-en.webp" width="1600" height="684" alt="The Data donation settings. One item is waiting to be sent, marked Health, with the e-mail address masked, and Allow and Delete buttons beside it." loading="lazy" decoding="async" />
+            <figcaption>Settings → Data donation</figcaption>
+          </figure>
+          </article>
+
+          <article class="feature" id="connect">
+            <div class="feature-text">
+              <span class="feature-num">03</span>
+              <h2>Your AI, on the plan you already have</h2>
+              <p>
+                Dureon does not resell AI. It runs each provider's official program on your
+                computer, as it is.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <strong>The official programs, unmodified</strong>
+                  <span>Dureon runs Codex, Claude Code and Antigravity without changing them. You sign in yourself, on the provider's own page that the program opens.</span>
+                </li>
+                <li>
+                  <strong>Billing stays where it was</strong>
+                  <span>Your existing subscription or plan applies. Dureon is free and takes no fee in the middle, and it does not resell usage.</span>
+                </li>
+                <li>
+                  <strong>Open source</strong>
+                  <span>Published under the MIT licence. You can check in the code what is collected and what is sent.</span>
+                </li>
+              </ul>
+              <p class="feature-links">
+                <a href="legal.html#ai">AI services and their terms</a>
+                <a data-href="sourceUrl">Source code</a>
+              </p>
             </div>
-          </div>
+            <figure class="window">
+            <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
+            <img src="../shots/connect-en.webp" width="1400" height="1117" alt="The Dureon welcome screen. Codex is ready, Claude has a sign-in button, and data donation starts switched off." loading="lazy" decoding="async" />
+            <figcaption>The first screen after installing. The app speaks 17 languages</figcaption>
+          </figure>
+          </article>
         </div>
       </section>
 
@@ -138,11 +214,11 @@
         <div class="wrap">
           <div class="section-head">
             <h2>What leaves, what stays</h2>
-            <p class="lede">Only what is on the right-hand card leaves your computer.</p>
+            <p class="lede">Only what is in the right-hand column leaves your computer.</p>
           </div>
-          <div class="split">
+          <div class="ledger">
             <div>
-              <h3>Stays on your computer</h3>
+              <h3><i></i>Stays on your computer</h3>
               <ul>
                 <li>The AI's answers</li>
                 <li>Code the AI wrote and the results of running it</li>
@@ -163,7 +239,7 @@
               </ul>
             </div>
             <div class="col-give">
-              <h3>What you donate</h3>
+              <h3><i></i>What you donate</h3>
               <ul>
                 <li>
                   What you typed yourself
@@ -195,31 +271,20 @@
             <h2>Four steps before anything leaves</h2>
             <p class="lede">You can stop at any step.</p>
           </div>
-          <ol class="steps">
+          <ol class="flow">
             <li>
-              <span class="num">1</span>
               <h3>Turn on</h3>
               <p>You turn it on per conversation. The first time, the app shows what would be sent, using your own conversation.</p>
             </li>
             <li>
-              <span class="num">2</span>
               <h3>Filter</h3>
-              <p>
-                On your computer, AI answers and pasted text are dropped, and phone numbers, resident
-                registration numbers, e-mail and street addresses, card and account numbers, links
-                and passwords are masked.
-              </p>
+              <p>On your computer, AI answers and pasted text are dropped and personal details are masked.</p>
             </li>
             <li>
-              <span class="num">3</span>
               <h3>Wait</h3>
-              <p>
-                It waits for 24 hours. You can read it and delete it during that time. Turning
-                donation off for a conversation also removes what that conversation has waiting.
-              </p>
+              <p>It waits for 24 hours. You can read it and delete it during that time.</p>
             </li>
             <li>
-              <span class="num">4</span>
               <h3>Send</h3>
               <p>Nothing goes until you press Send. You can still withdraw afterwards.</p>
             </li>
@@ -233,45 +298,6 @@
               hold other people's personal data or company secrets.
             </p>
             <p>Masking is built for Korean formats today, such as Korean phone and resident registration numbers.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="connect" class="soft">
-        <div class="wrap">
-          <div class="section-head">
-            <h2>Your AI, on the plan you already have</h2>
-            <p class="lede">
-              Dureon does not resell AI. It runs each provider's official program on your
-              computer, as it is.
-            </p>
-          </div>
-          <div class="three">
-            <div>
-              <h3>The official programs, unmodified</h3>
-              <p>
-                Dureon runs Codex, Claude Code and Antigravity without changing them. You sign in
-                yourself, on the provider's own page that the program opens.
-              </p>
-            </div>
-            <div>
-              <h3>Billing stays where it was</h3>
-              <p>
-                Your existing subscription or plan applies. Dureon is free and takes no fee in the
-                middle, and it does not resell usage.
-              </p>
-            </div>
-            <div>
-              <h3>Open source</h3>
-              <p>
-                Published under the MIT licence. You can check in the code what is collected and
-                what is sent.
-              </p>
-            </div>
-          </div>
-          <div class="more">
-            <a class="button quiet" href="legal.html#ai">AI services and their terms</a>
-            <a class="button quiet" data-href="sourceUrl">Source code</a>
           </div>
         </div>
       </section>
@@ -426,76 +452,75 @@
 
       <section id="download" class="soft">
         <div class="wrap">
-          <div class="section-head center">
-            <h2>Download the beta</h2>
+          <div class="section-head">
+            <h2>Download</h2>
             <p class="lede">Free. Donation starts switched off.</p>
           </div>
           <div class="note gap-bottom" data-unless="collectorOpen">
             <h3>This is a preview</h3>
             <p>
-              The collection server is not open yet. The app you download today has nowhere to send
-              to: you can try the consent screen, the filtering and the waiting list, but sending
-              does not work. When the server opens we will say so here and post a new version.
-              Until then nothing you write leaves your computer.
+              The collection server is not open yet. The app you download today has nowhere to
+              send to: you can try the consent screen, the filtering and the waiting list, but
+              sending does not work. When the server opens we will say so here and post a new
+              version. Until then nothing you write leaves your computer.
             </p>
           </div>
-          <div class="platforms">
-            <article class="platform" data-os="win">
-              <header>
-                <h3>Windows</h3>
-                <span class="tag give here">This computer</span>
-              </header>
-              <p>0.1.14 beta · 64-bit</p>
-              <div class="platform-actions">
-                <a
-                  class="button"
-                  data-href="downloadWinUrl"
-                  data-ready="Download the installer"
-                  data-pending="Coming soon"
-                  >Coming soon</a
-                >
+          <div class="dl-grid">
+            <div class="dl-files">
+              <div class="getfile light">
+              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="Coming soon">
+                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
+                <span class="getfile-name">
+                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
+                  <small>Windows 10/11 · 64-bit · <span data-text="downloadWinSize">213MB</span></small>
+                </span>
+                <span class="getfile-cta"><span data-cta>Download</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg></span>
+              </a>
               </div>
-              <dl>
-                <dt>SHA-256</dt>
-                <dd><code data-text="downloadWinSha256"></code><span data-fallback>Published with the download</span></dd>
-              </dl>
-            </article>
-            <article class="platform" data-os="mac">
-              <header>
-                <h3>macOS</h3>
-                <span class="tag give here">This computer</span>
-              </header>
-              <p>In preparation · Apple silicon, Intel</p>
-              <div class="platform-actions">
-                <a
-                  class="button"
-                  data-href="downloadMacArmUrl"
-                  data-ready="Download for Apple silicon"
-                  data-pending="Apple silicon: in preparation"
-                  >Apple silicon: in preparation</a
-                >
-                <a
-                  class="button quiet"
-                  data-href="downloadMacIntelUrl"
-                  data-ready="Download for Intel"
-                  data-pending="Intel: in preparation"
-                  >Intel: in preparation</a
-                >
+              <div class="dl-hash">
+                <div class="dl-hash-head">
+                  <span>SHA-256</span>
+                  <button class="copy" type="button" data-copy="downloadWinSha256" data-done="Copied">Copy</button>
+                </div>
+                <code data-text="downloadWinSha256"></code><span data-fallback>Published with the download</span>
+                <span>You can check that your download is the same file, in PowerShell.</span>
+                <pre><code>Get-FileHash .\<span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span></code></pre>
               </div>
-              <dl>
-                <dt>SHA-256 · Apple silicon</dt>
-                <dd><code data-text="downloadMacArmSha256"></code><span data-fallback>Published with the download</span></dd>
-                <dt>SHA-256 · Intel</dt>
-                <dd><code data-text="downloadMacIntelSha256"></code><span data-fallback>Published with the download</span></dd>
-              </dl>
-            </article>
-          </div>
-          <div class="download-foot">
-            <p class="hero-note">There are no automatic updates. New versions are published on this page.</p>
-            <div class="hero-actions">
-              <a class="button quiet" data-href="sourceUrl">Source code</a>
-              <a class="button quiet" href="legal.html#privacy">Privacy policy</a>
-              <a class="button quiet" href="legal.html#terms">Terms of use</a>
+              <div class="dl-other">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M8.5 20h7M12 16.500V20"/></svg>
+                <span><strong>macOS</strong>Apple silicon, Intel</span>
+                <span>
+                  <a data-href="downloadMacArmUrl" data-ready="Download for Apple silicon" data-pending="In preparation">In preparation</a>
+                  <a data-href="downloadMacIntelUrl" data-ready="Download for Intel"></a>
+                </span>
+              </div>
+              <p class="dl-links">
+                <span>There are no automatic updates. New versions are published on this page.</span>
+                <a data-href="sourceUrl">Source code</a>
+                <a href="legal.html#privacy">Privacy policy</a>
+                <a href="legal.html#terms">Terms of use</a>
+              </p>
+            </div>
+            <div id="install">
+              <h3 class="dl-title">Install and start</h3>
+              <ol class="install">
+                <li>
+                  <strong>Download the installer and run it</strong>
+                  <span>Works on 64-bit Windows 10 and 11. No administrator rights are needed.</span>
+                </li>
+                <li>
+                  <strong>If Windows shows a warning</strong>
+                  <span>The beta is not code-signed yet, so it appears as "unknown publisher". Choose <kbd>More info</kbd>, then <kbd>Run anyway</kbd>.</span>
+                </li>
+                <li>
+                  <strong>Sign in to the AI you use</strong>
+                  <span>Sign in with your existing subscription, on the page each AI's official program opens.</span>
+                </li>
+                <li>
+                  <strong>Turn donation on when you want to</strong>
+                  <span>Nothing is collected until you press Turn donation on in a conversation's header.</span>
+                </li>
+              </ol>
             </div>
           </div>
         </div>
@@ -504,22 +529,43 @@
 
     <footer class="site-footer">
       <div class="wrap">
-        <nav aria-label="Footer">
-          <a href="../index.html" hreflang="ko" lang="ko">한국어</a>
-          <a href="legal.html">Terms and policies</a>
-          <a href="partners.html">Partners and investors</a>
-          <a href="operators.html">For other countries</a>
-          <a data-href="contactEmail">Contact</a>
-        </nav>
-        <p><span data-text="operator"></span></p>
-        <p>
-          <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
-        </p>
-        <p>
-          Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its
-          makers. Codex, Claude, Gemini, Antigravity and Copilot are trademarks of their owners.
-          Dureon is not affiliated with or endorsed by those companies.
-        </p>
+        <div class="foot-cols">
+          <div class="foot-brand">
+            <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z" /></svg>Dureon</a>
+            <p>A desktop app that donates only what you wrote yourself, to AI in your language.</p>
+          </div>
+          <nav aria-label="Product">
+            <h2>Product</h2>
+            <a href="index.html#download">Download</a>
+            <a href="index.html#features">Features</a>
+            <a href="index.html#faq">FAQ</a>
+            <a data-href="sourceUrl">Source code</a>
+          </nav>
+          <nav aria-label="Terms and policies">
+            <h2>Terms and policies</h2>
+            <a href="legal.html">Terms and policies</a>
+            <a href="legal.html#privacy">Privacy</a>
+            <a href="legal.html#ai">AI services and their terms</a>
+          </nav>
+          <nav aria-label="More">
+            <h2>More</h2>
+            <a href="partners.html">Partners and investors</a>
+            <a href="operators.html">For other countries</a>
+            <a href="../index.html" hreflang="ko" lang="ko">한국어</a>
+            <a data-href="contactEmail">Contact</a>
+          </nav>
+        </div>
+        <div class="foot-legal">
+          <p><span data-text="operator"></span></p>
+          <p>
+            <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
+          </p>
+          <p>
+            Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its
+            makers. Codex, Claude, Gemini, Antigravity and Copilot are trademarks of their owners.
+            Dureon is not affiliated with or endorsed by those companies.
+          </p>
+        </div>
       </div>
     </footer>
     <script src="../site.js"></script>
