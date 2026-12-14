@@ -111,7 +111,7 @@
               </div>
               <div class="boundary-foot">
                 <div>Stays on their computer</div>
-                <div>Leaves only when they press Send</div>
+                <div>Leaves only from chats they turned on</div>
               </div>
             </div>
           </div>
@@ -200,7 +200,7 @@
             <div>
               <h3>The collection server</h3>
               <p>
-                Receives records only when a donor presses Send. A withdrawal deletes the text and
+                Checks every record again when it arrives and keeps only what passes. A withdrawal deletes the text and
                 keeps the proof that it was deleted.
               </p>
             </div>
@@ -214,8 +214,9 @@
                 app shows the person's own conversation beside exactly what would be sent.
               </p>
               <p>
-                Filtered text waits 24 hours in a visible queue. Nothing is sent until the donor
-                presses Send, and everything sent can be withdrawn later.
+                Text is checked on the device, shown in a visible queue, and sent on its own about 10
+                minutes later. The server checks it once more, and everything sent can be withdrawn
+                later.
               </p>
             </div>
             <pre aria-label="Example of one record as it arrives"><span class="dim">// one record, as stored by the server</span>
@@ -300,8 +301,8 @@
                   Phone numbers, e-mail, addresses, links and passwords masked
                   <small>Also resident registration, card and account numbers, access keys, IP addresses and the user name in folder paths.</small>
                 </li>
-                <li>Review queue with delete before sending</li>
-                <li>Send on click; record stored by the server</li>
+                <li>Automatic check on the device, then sent about 10 minutes later</li>
+                <li>Second check on the server before a record is stored</li>
                 <li>Withdraw all; text deleted and logged in the ledger</li>
               </ul>
             </div>

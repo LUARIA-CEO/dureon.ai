@@ -313,39 +313,6 @@
   max-width: none;
 }
 
-/* ── 함께 쓰는 AI 한 줄 ─────────────────────────────────── */
-.works {
-  padding-block: 1.4rem;
-  border-bottom: 1px solid var(--line);
-  background: var(--bg);
-}
-
-.works .wrap {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.4rem 1.75rem;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
-.works ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem 1.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  color: var(--ink);
-  font-weight: 600;
-}
-
-.works li small {
-  margin-left: 0.3rem;
-  font-weight: 500;
-  color: var(--muted);
-}
-
 /* ── 기능: 글과 앱 화면을 번갈아 놓는다 ─────────────────── */
 .features {
   display: grid;
@@ -385,34 +352,6 @@
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--muted);
-}
-
-.feature-list {
-  display: grid;
-  gap: 0;
-  margin: 0.4rem 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--line);
-}
-
-.feature-list li {
-  display: grid;
-  gap: 0.15rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.feature-list strong {
-  color: var(--ink);
-  font-size: 0.9375rem;
-  font-weight: 650;
-}
-
-.feature-list span {
-  font-size: 0.9375rem;
-  line-height: 1.6;
   color: var(--muted);
 }
 
@@ -526,58 +465,6 @@
 
 .ledger .more li small {
   font-size: 0.8125rem;
-}
-
-/* ── 기부 순서: 번호가 한 줄로 이어진다 ─────────────────── */
-.flow {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  counter-reset: flow;
-}
-
-.flow li {
-  position: relative;
-  display: grid;
-  align-content: start;
-  gap: 0.5rem;
-  padding: 2.4rem 1.5rem 0 0;
-  counter-increment: flow;
-}
-
-.flow li::before {
-  content: "";
-  position: absolute;
-  top: 0.8rem;
-  right: 0;
-  left: 0;
-  height: 1px;
-  background: var(--line);
-}
-
-.flow li::after {
-  content: counter(flow);
-  position: absolute;
-  top: 0;
-  left: 0;
-  display: grid;
-  place-items: center;
-  width: 1.65rem;
-  height: 1.65rem;
-  border-radius: 50%;
-  background: var(--ink);
-  color: #fff;
-  font-size: 0.8125rem;
-  font-weight: 650;
-}
-
-.flow p {
-  font-size: 0.9375rem;
-  line-height: 1.65;
-  color: var(--muted);
 }
 
 /* ── 내려받기와 설치 ─────────────────────────────────────── */
@@ -810,11 +697,6 @@
   .feature.flip > .feature-text {
     order: 0;
   }
-
-  .flow {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 2rem;
-  }
 }
 
 @media (max-width: 640px) {
@@ -825,10 +707,6 @@
   .ledger > div + div {
     border-top: 1px solid var(--line);
     border-left: 0;
-  }
-
-  .flow {
-    grid-template-columns: 1fr;
   }
 
   .getfile-main {

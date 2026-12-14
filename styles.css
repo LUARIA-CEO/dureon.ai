@@ -129,17 +129,6 @@ small {
   width: min(48rem, 100%);
 }
 
-/* 화면에는 없고 화면 낭독기만 읽는 글 */
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
 /* 키보드로 들어오면 나타나는 "본문으로 건너뛰기" */
 .skip {
   position: absolute;
@@ -350,12 +339,6 @@ section.dark h3 {
   margin-bottom: clamp(2rem, 5vw, 3.5rem);
 }
 
-.section-head.center {
-  margin-inline: auto;
-  justify-items: center;
-  text-align: center;
-}
-
 .kicker {
   font-size: 0.875rem;
   font-weight: 600;
@@ -486,12 +469,6 @@ section.dark h3 {
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent);
 }
 
-.tag.plain {
-  background: color-mix(in srgb, var(--bg) 70%, transparent);
-  color: var(--muted);
-  box-shadow: inset 0 0 0 1px var(--line);
-}
-
 .tag.ok {
   background: var(--ok-soft);
   color: var(--ok);
@@ -519,29 +496,6 @@ mark {
 .boundary-foot > div + div {
   color: var(--accent-ink);
   font-weight: 600;
-}
-
-/* 첫 화면 아래 세 가지 요점 */
-.points {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(1.25rem, 3vw, 2.5rem);
-  width: min(54rem, 100%);
-  margin: clamp(2.5rem, 5vw, 3.5rem) auto 0;
-}
-
-.points > div {
-  display: grid;
-  gap: 0.3rem;
-  align-content: start;
-  padding-top: 1.1rem;
-  border-top: 1px solid var(--line);
-}
-
-.points p {
-  font-size: 0.9375rem;
-  line-height: 1.6;
-  color: var(--muted);
 }
 
 /* 두 장 카드: 남는 것과 보태는 것, 되는 것과 없는 것 */
@@ -971,96 +925,6 @@ td code {
   overflow-wrap: anywhere;
 }
 
-/* 내려받기: 운영체제별 카드. 방문자의 컴퓨터와 같은 카드(.current)를 앞에 둔다. */
-.platforms {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-  width: min(54rem, 100%);
-  margin-inline: auto;
-}
-
-.platform {
-  display: grid;
-  align-content: start;
-  gap: 1rem;
-  padding: clamp(1.5rem, 4vw, 2.25rem);
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-}
-
-.platform.current {
-  order: -1;
-  border-color: var(--ink);
-  box-shadow: var(--shadow);
-}
-
-.platform header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.platform h3 {
-  font-size: 1.375rem;
-}
-
-.platform .here {
-  display: none;
-}
-
-.platform.current .here {
-  display: inline-flex;
-}
-
-.platform > p {
-  color: var(--muted);
-  font-size: 0.9375rem;
-}
-
-.platform-actions {
-  display: grid;
-  gap: 0.6rem;
-}
-
-.platform .button {
-  width: 100%;
-}
-
-.platform dl {
-  display: grid;
-  gap: 0.15rem;
-  margin: 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.8125rem;
-  line-height: 1.6;
-}
-
-.platform dt {
-  color: var(--muted);
-}
-
-.platform dd {
-  margin: 0;
-  color: var(--ink);
-  overflow-wrap: anywhere;
-}
-
-.platform dd + dt {
-  margin-top: 0.6rem;
-}
-
-.download-foot {
-  display: grid;
-  justify-items: center;
-  gap: 1rem;
-  margin-top: 1.75rem;
-  text-align: center;
-}
-
 /* 단추가 모두 숨겨졌으면 빈 줄을 남기지 않는다. */
 .hero-actions:not(:has(> :not([hidden]))) {
   display: none;
@@ -1244,19 +1108,6 @@ td code {
     padding: 0.9rem;
   }
 
-  .points {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  .points > div {
-    padding-block: 1rem;
-  }
-
-  .points > div:last-child {
-    border-bottom: 1px solid var(--line);
-  }
-
   .split {
     grid-template-columns: 1fr;
   }
@@ -1344,14 +1195,6 @@ td code {
   }
 
   .download {
-    border-radius: var(--radius);
-  }
-
-  .platforms {
-    grid-template-columns: 1fr;
-  }
-
-  .platform {
     border-radius: var(--radius);
   }
 
