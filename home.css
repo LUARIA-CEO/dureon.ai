@@ -846,3 +846,52 @@
     display: none;
   }
 }
+
+/* ── 질문 더 보기: 누르면 단추는 사라지고 목록이 이어진다 ─── */
+.faq-more {
+  margin-top: 1.75rem;
+}
+
+.faq-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 0.625rem;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-more > summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: translateY(-0.12rem) rotate(45deg);
+}
+
+.faq-more > summary:hover {
+  border-color: var(--ink);
+}
+
+.faq-more[open] {
+  margin-top: 0;
+}
+
+.faq-more[open] > summary {
+  display: none;
+}
+
+.faq-more .faq {
+  border-top: 0;
+}
