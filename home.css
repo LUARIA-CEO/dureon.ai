@@ -491,6 +491,43 @@
   color: var(--muted);
 }
 
+.ledger .more {
+  margin-top: 0.6rem;
+  font-weight: 400;
+}
+
+.ledger .more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--text);
+  list-style: none;
+  cursor: pointer;
+}
+
+.ledger .more summary::-webkit-details-marker {
+  display: none;
+}
+
+.ledger .more ul {
+  margin-top: 0.6rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--line);
+}
+
+.ledger .more li {
+  padding: 0.45rem 0;
+  border-top: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.ledger .more li small {
+  font-size: 0.8125rem;
+}
+
 /* ── 기부 순서: 번호가 한 줄로 이어진다 ─────────────────── */
 .flow {
   display: grid;
@@ -557,14 +594,59 @@
 }
 
 .dl-hash {
-  display: grid;
-  gap: 0.35rem;
   padding: 0.9rem 1rem;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
   background: var(--bg);
   font-size: 0.8125rem;
   color: var(--muted);
+}
+
+/* 파일 지문 확인은 필요한 사람만 펼쳐 본다. */
+.dl-hash summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text);
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.dl-hash summary::-webkit-details-marker {
+  display: none;
+}
+
+.dl-hash summary small {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.dl-hash summary::after,
+.ledger .more summary::after {
+  content: "";
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-left: auto;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: translateY(-0.1rem) rotate(45deg);
+}
+
+.dl-hash[open] summary::after,
+.ledger .more[open] summary::after {
+  transform: translateY(0.1rem) rotate(-135deg);
+}
+
+.dl-hash-body {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
 }
 
 .dl-hash-head {
@@ -697,6 +779,7 @@
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .dl-title {

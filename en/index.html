@@ -63,12 +63,12 @@
       <section class="top">
         <div class="wrap top-grid">
           <div class="top-copy">
-            <p class="eyebrow"><span class="chip" data-text="version">0.1.14 beta</span>For Windows · Free · Open source</p>
+            <p class="eyebrow"><span class="chip" data-text="version">0.1.14 beta</span>For Windows · Free</p>
             <h1>The words you write to AI can teach AI your language</h1>
             <p class="lede">
-              Dureon is a desktop app for Codex, Claude Code and other AI agents, on the
-              subscriptions you already have. In conversations where you turn donation on, it
-              sends only what you typed yourself. The AI's answers stay on your computer.
+              Dureon is a program for talking to AI such as Codex and Claude Code. You pay what you
+              already pay for them. In conversations where you turn donation on, it gives only
+              what you wrote yourself. The AI's answers stay on your computer.
             </p>
             <div class="getfile">
               <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="Coming soon">
@@ -81,15 +81,15 @@
               </a>
               <p class="getfile-meta">
                 <span>macOS in preparation</span>
-                <a href="#install">Install steps and SHA-256</a>
-                <a data-href="sourceUrl">Source code</a>
+                <a href="#install">Install steps</a>
+                <a href="#faq">New here?</a>
               </p>
               <p class="getfile-handheld" data-handheld hidden>The installer is for Windows computers. Open dureon.ai on your computer to download it.</p>
             </div>
             <ul class="top-facts">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Donation starts switched off</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>24-hour wait before sending</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Withdraw any time</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Ask for deletion later</li>
             </ul>
           </div>
           <figure class="window top-shot">
@@ -119,7 +119,7 @@
               <h2>You see what would leave before anything does</h2>
               <p>
                 The first time you turn donation on, the app builds an example from your own
-                conversation. The original is on the left, and what would go to the server is on
+                conversation. The original is on the left, and what would actually be sent is on
                 the right.
               </p>
               <ul class="feature-list">
@@ -150,7 +150,7 @@
               <h2>It waits 24 hours, and goes only when you press Send</h2>
               <p>
                 Filtered text does not leave straight away. It sits in a queue where you can read
-                exactly what would go to the server and delete anything you would rather not send.
+                exactly what would be sent and delete anything you would rather not send.
               </p>
               <ul class="feature-list">
                 <li>
@@ -162,8 +162,8 @@
                   <span>Nothing goes until you do.</span>
                 </li>
                 <li>
-                  <strong>You can withdraw afterwards</strong>
-                  <span>Ask for one item, or everything sent from this device, to be deleted.</span>
+                  <strong>You can ask for deletion afterwards</strong>
+                  <span>Ask for one item, or everything sent from this computer, to be deleted (withdrawal).</span>
                 </li>
               </ul>
             </div>
@@ -192,8 +192,8 @@
                   <span>Your existing subscription or plan applies. Dureon is free and takes no fee in the middle, and it does not resell usage.</span>
                 </li>
                 <li>
-                  <strong>Open source</strong>
-                  <span>Published under the MIT licence. You can check in the code what is collected and what is sent.</span>
+                  <strong>Anyone can look inside</strong>
+                  <span>The code the program is made of (its source code) is public. You can check for yourself what is collected and what is sent.</span>
                 </li>
               </ul>
               <p class="feature-links">
@@ -228,7 +228,7 @@
                   <small>Left out because the app cannot tell where it came from.</small>
                 </li>
                 <li>
-                  Sign-in details and API keys
+                  Sign-in details and secret keys (API keys)
                   <small>Each AI's official program handles sign-in.</small>
                 </li>
                 <li>Conversations where donation is off</li>
@@ -243,21 +243,30 @@
               <ul>
                 <li>
                   What you typed yourself
-                  <small>Questions, instructions and corrections you typed into the message box after turning donation on.</small>
+                  <small>Questions, instructions and corrections you typed into the message box after turning donation on. Personal details are masked before sending.</small>
                 </li>
                 <li>
-                  Which AI the conversation was with
-                  <small>Terms differ by AI, so each record says whether it is for training or for evaluation.</small>
-                </li>
-                <li>How many characters you typed and how many you pasted</li>
-                <li>How many personal details were masked, and the time</li>
-                <li>
-                  A random number for each conversation
-                  <small>Groups what came from the same conversation. It has nothing to do with the conversation's title.</small>
-                </li>
-                <li>
-                  A randomly generated donor number
-                  <small>Not linked to your name, e-mail or AI account. Used when you withdraw.</small>
+                  A short record that goes with it
+                  <small>Which AI the conversation was with, character counts, the time, and random numbers.</small>
+                  <details class="more">
+                    <summary>See the record in detail</summary>
+                    <ul>
+                      <li>
+                        Which AI the conversation was with
+                        <small>Terms differ by AI, so each record says whether it is for training or for evaluation.</small>
+                      </li>
+                      <li>How many characters you typed and how many you pasted</li>
+                      <li>How many personal details were masked, and the time</li>
+                      <li>
+                        A random number for each conversation
+                        <small>Groups what came from the same conversation. It has nothing to do with the conversation's title.</small>
+                      </li>
+                      <li>
+                        A randomly generated donor number
+                        <small>Not linked to your name, e-mail or AI account. Used when you withdraw.</small>
+                      </li>
+                    </ul>
+                  </details>
                 </li>
               </ul>
             </div>
@@ -286,7 +295,7 @@
             </li>
             <li>
               <h3>Send</h3>
-              <p>Nothing goes until you press Send. You can still withdraw afterwards.</p>
+              <p>Nothing goes until you press Send. You can still ask for deletion afterwards.</p>
             </li>
           </ol>
           <div class="note gap-top">
@@ -350,6 +359,24 @@
             <h2>Questions people ask</h2>
           </div>
           <div class="faq">
+            <details>
+              <summary>What kind of program is Dureon?</summary>
+              <p>
+                A program for asking AI to do things in plain words. It puts AI such as Codex,
+                Claude Code and Antigravity on one screen, and adds donation. When you turn
+                donation on in a conversation, only what you wrote yourself is gathered to help
+                build AI in your language.
+              </p>
+            </details>
+            <details>
+              <summary>What are Codex, Claude Code and Antigravity?</summary>
+              <p>
+                AI programs made by OpenAI, Anthropic and Google. You ask in writing, and they read
+                and change files on your computer for you. Each needs an account with its maker,
+                and you pay whatever that company charges. Dureon runs these programs on your
+                computer as they are.
+              </p>
+            </details>
             <details>
               <summary>Does it cost anything?</summary>
               <p>
@@ -434,7 +461,7 @@
             <details>
               <summary>Which computers does it run on?</summary>
               <p>
-                There is a Windows 64-bit beta today. macOS builds for Apple silicon and Intel are in
+                There is a beta for Windows 10 and 11 computers today. A Mac (macOS) version is in
                 preparation and will appear on this page. The app's screens are in Korean and
                 English.
               </p>
@@ -442,8 +469,10 @@
             <details>
               <summary>Windows shows a warning when I install it.</summary>
               <p>
-                The beta is not code-signed yet, so Windows shows "unknown publisher". You can check
-                your download against the SHA-256 value below.
+                The beta has not yet been through the step that registers its maker with Windows (code
+                signing), so Windows shows "unknown publisher". In the warning, choose "More info" and
+                then "Run anyway". How to check that your download is the right file is next to the
+                <a href="#install">install steps</a>.
               </p>
             </details>
           </div>
@@ -459,10 +488,10 @@
           <div class="note gap-bottom" data-unless="collectorOpen">
             <h3>This is a preview</h3>
             <p>
-              The collection server is not open yet. The app you download today has nowhere to
-              send to: you can try the consent screen, the filtering and the waiting list, but
-              sending does not work. When the server opens we will say so here and post a new
-              version. Until then nothing you write leaves your computer.
+              The place that receives donations (the collection server) is not open yet. For now you
+              can try the consent screen, the masking of personal details and the waiting list, but
+              sending does not work. When it opens we will say so here and post a new version.
+              Until then nothing you write leaves your computer.
             </p>
           </div>
           <div class="dl-grid">
@@ -477,15 +506,19 @@
                 <span class="getfile-cta"><span data-cta>Download</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg></span>
               </a>
               </div>
-              <div class="dl-hash">
-                <div class="dl-hash-head">
-                  <span>SHA-256</span>
-                  <button class="copy" type="button" data-copy="downloadWinSha256" data-done="Copied">Copy</button>
+              <details class="dl-hash">
+                <summary>Check that your download is the right file <small>optional</small></summary>
+                <div class="dl-hash-body">
+                  <span>The value below is this installer's fingerprint (SHA-256). If the value worked out from your download is the same, it is the same file.</span>
+                  <div class="dl-hash-head">
+                    <span>SHA-256</span>
+                    <button class="copy" type="button" data-copy="downloadWinSha256" data-done="Copied">Copy</button>
+                  </div>
+                  <code data-text="downloadWinSha256"></code><span data-fallback>Published with the download</span>
+                  <span>Open PowerShell on Windows and type the line below to get the value.</span>
+                  <pre><code>Get-FileHash .\<span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span></code></pre>
                 </div>
-                <code data-text="downloadWinSha256"></code><span data-fallback>Published with the download</span>
-                <span>You can check that your download is the same file, in PowerShell.</span>
-                <pre><code>Get-FileHash .\<span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span></code></pre>
-              </div>
+              </details>
               <div class="dl-other">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M8.5 20h7M12 16.500V20"/></svg>
                 <span><strong>macOS</strong>Apple silicon, Intel</span>
@@ -506,11 +539,11 @@
               <ol class="install">
                 <li>
                   <strong>Download the installer and run it</strong>
-                  <span>Works on 64-bit Windows 10 and 11. No administrator rights are needed.</span>
+                  <span>Works on Windows 10 and 11 computers. No administrator rights are needed.</span>
                 </li>
                 <li>
                   <strong>If Windows shows a warning</strong>
-                  <span>The beta is not code-signed yet, so it appears as "unknown publisher". Choose <kbd>More info</kbd>, then <kbd>Run anyway</kbd>.</span>
+                  <span>Because it is a beta, it appears as "unknown publisher". Choose <kbd>More info</kbd>, then <kbd>Run anyway</kbd>.</span>
                 </li>
                 <li>
                   <strong>Sign in to the AI you use</strong>
