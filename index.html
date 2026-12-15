@@ -15,7 +15,7 @@
       content="내가 직접 쓴 글만 보냅니다. AI의 답변은 보내지 않습니다."
     />
     <meta property="og:url" content="https://dureon.ai/" />
-    <meta property="og:image" content="https://dureon.ai/og.png" />
+    <meta property="og:image" content="https://dureon.ai/og.png?v=2" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="canonical" href="https://dureon.ai/" />
@@ -30,6 +30,7 @@
     />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="home.css?v=9" />
+    <link rel="stylesheet" href="landing.css?v=1" />
   </head>
   <body class="home">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -60,121 +61,112 @@
     </header>
 
     <main id="main">
-      <section class="top">
-        <div class="wrap top-grid">
-          <div class="top-copy">
-            <p class="eyebrow"><span class="chip" data-text="version">0.1.14 베타</span>Windows용 · 무료</p>
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero-copy">
             <h1>AI에게 쓴 내 글을<br />우리말 AI에 보탭니다</h1>
-            <p class="lede">
-              AI와 대화하는 컴퓨터 프로그램입니다. 내가 원하는 대화에서만, 내가 직접 쓴 글을
-              우리말 AI를 만드는 데 보탭니다.
-            </p>
-            <div class="getfile">
-              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="곧 공개합니다">
-                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
-                <span class="getfile-name">
-                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
-                  <small>Windows 10·11 · 64비트 · <span data-text="downloadWinSize">213MB</span></small>
-                </span>
-                <span class="getfile-cta"><span data-cta>내려받기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
-              </a>
-              <p class="getfile-meta">
-                <span>macOS·Linux는 준비 중</span>
-                <a href="download.html#install">설치 방법</a>
-                <a href="faq.html">처음이라면</a>
-              </p>
+            <p class="lede">AI와 대화하는 컴퓨터 프로그램입니다. 내가 원하는 대화에서만, 내가 직접 쓴 글을 우리말 AI를 만드는 데 보탭니다.</p>
+            <div class="hero-get">
+              <a class="dl" data-getfile="downloadWinUrl" data-pending="곧 공개합니다"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg><span data-cta>Windows용 내려받기</span></a>
+              <p class="dl-meta"><span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span> · <span data-text="downloadWinSize">213MB</span> · Windows 10·11 · <span data-text="version">0.1.14 베타</span> · 무료</p>
+              <p class="dl-links"><span>macOS·Linux는 준비 중</span><a href="download.html#install">설치 방법</a><a href="faq.html">처음이라면</a></p>
               <p class="getfile-after" data-after-download hidden>내려받기가 시작됐습니다. <a href="download.html#install">설치 방법 보기</a></p>
               <p class="getfile-handheld" data-handheld hidden>설치 파일은 Windows 컴퓨터용입니다. 컴퓨터에서 dureon.ai를 열어 받아 주세요.</p>
             </div>
-            <ul class="top-facts">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>기부는 꺼진 채로 시작</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>보내기 전에 자동 검수</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>보낸 뒤 삭제 요청</li>
-            </ul>
           </div>
-          <figure class="shot top-shot">
-            <div class="window">
-              <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
-              <div class="stage">
-                <img src="shots/thread.webp" width="1600" height="1000" alt="두레온 대화 화면 전체. 위쪽의 기부 중 표시와 내가 쓴 글에 번호 테두리가 있다." fetchpriority="high" />
-                <span class="spot" style="left:46.84%;top:0.38%;width:8.87%;height:4.25%" aria-hidden="true"><i>1</i></span>
-                <span class="spot" style="left:42.19%;top:47.62%;width:46.64%;height:9.75%" aria-hidden="true"><i>2</i></span>
-              </div>
+        </div>
+        <div class="stage-wrap">
+          <figure class="stage-panel">
+            <div class="stage-shot">
+              <img class="app-shot" src="shots/home-thread-s.webp" srcset="shots/home-thread-s.webp 1280w, shots/home-thread.webp 2560w" sizes="(min-width: 1376px) 1168px, 88vw" width="2560" height="1600" alt="두레온 대화 화면. 위쪽의 기부 중 표시와 내가 쓴 글에 번호 테두리가 있다." fetchpriority="high" />
+              <span class="ring" style="left:46.84%;top:0.38%;width:8.87%;height:4.25%" aria-hidden="true"><i class="num">1</i></span>
+              <span class="ring" style="left:42.19%;top:47.62%;width:46.64%;height:9.75%" aria-hidden="true"><i class="num">2</i></span>
             </div>
-            <ol class="zooms">
-              <li class="zoom">
-                <img src="shots/thread-1.webp" width="276" height="80" style="--w:138px" alt="대화 위쪽을 크게 본 모습. 대화 제목 옆에 기부 중 표시와 기부 끄기 단추가 있다." loading="lazy" decoding="async" />
-                <p><i>1</i><span>기부를 켠 대화에는 <b>기부 중</b>이라고 표시됩니다. 옆의 <b>기부 끄기</b>를 누르면 그 뒤로는 보내지 않습니다.</span></p>
-              </li>
-              <li class="zoom">
-                <img src="shots/thread-2.webp" width="888" height="178" style="--w:444px" alt="내가 쓴 글을 크게 본 모습." loading="lazy" decoding="async" />
-                <p><i>2</i><span>보내는 것은 <b>내가 직접 친 글</b>뿐입니다. 아래에 이어지는 AI의 답변은 보내지 않습니다.</span></p>
-              </li>
-            </ol>
+            <figcaption class="floats">
+            <div class="float float-1">
+              <img src="shots/thread-1.webp" width="276" height="80" style="--w:138px" alt="대화 위쪽을 크게 본 모습. 대화 제목 옆에 기부 중 표시와 기부 끄기 단추가 있다." loading="lazy" decoding="async" />
+              <p><i class="num">1</i><span>기부를 켠 대화에는 <b>기부 중</b>이라고 표시됩니다. 옆의 <b>기부 끄기</b>를 누르면 그 뒤로는 보내지 않습니다.</span></p>
+            </div>
+            <div class="float float-2">
+              <img src="shots/thread-2.webp" width="888" height="178" style="--w:444px" alt="내가 쓴 글을 크게 본 모습." loading="lazy" decoding="async" />
+              <p><i class="num">2</i><span>보내는 것은 <b>내가 직접 친 글</b>뿐입니다. 아래에 이어지는 AI의 답변은 보내지 않습니다.</span></p>
+            </div>
+            </figcaption>
           </figure>
         </div>
       </section>
 
-      <section id="features">
+      <section class="creed" aria-labelledby="creed-title">
+        <div class="wrap">
+          <h2 id="creed-title" class="sr-only">두레온이 지키는 것</h2>
+          <ul class="creed-grid">
+            <li><h3>기부는 꺼진 채로 시작합니다</h3><p>대화마다 내가 켤 때만 보탭니다. 끄면 그 뒤로는 보내지 않습니다.</p></li>
+            <li><h3>내가 직접 친 글만 보냅니다</h3><p>AI의 답변, 붙여 넣은 글, 첨부 파일은 보내지 않습니다.</p></li>
+            <li><h3>보내기 전에 가리고, 보낸 뒤에도 지웁니다</h3><p>전화번호 같은 개인정보를 가리고 10분쯤 뒤에 보냅니다. 보낸 뒤에도 지워 달라고 요청할 수 있습니다.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="features" class="tour">
         <div class="wrap">
           <div class="section-head">
             <h2>이렇게 씁니다</h2>
           </div>
-          <ol class="points">
-            <li class="point">
-              <div class="point-text">
-                <span class="feature-num">01</span>
+          <div class="bento">
+            <article class="tile tile-a">
+              <div class="tile-text">
                 <h3>쓰던 AI를 그대로 씁니다</h3>
                 <p>쓰던 계정으로 로그인합니다. 요금도 쓰던 그대로이고, 두레온은 무료입니다.</p>
                 <a class="go" href="how.html#connect">화면으로 보기</a>
               </div>
-              <div class="point-shot"><img src="shots/connect-0.webp" width="552" height="214" style="--w:276px" alt="AI 목록을 크게 본 모습. Codex와 Claude가 나란히 있다." loading="lazy" decoding="async" /></div>
-            </li>
-            <li class="point">
-              <div class="point-text">
-                <span class="feature-num">02</span>
-                <h3>기부는 내가 켤 때만 합니다</h3>
-                <p>꺼진 채로 시작합니다. 켜기 전에 무엇을 보내게 되는지 내 대화로 먼저 보여 줍니다.</p>
+              <div class="tile-art"><picture><source media="(max-width: 859px)" srcset="shots/connect-0.webp" width="552" height="214" /><img src="shots/home-connect.webp" width="1496" height="820" alt="시작 화면의 AI 목록. Codex는 준비됨, Claude는 로그인 단추가 있다." loading="lazy" decoding="async" /></picture></div>
+            </article>
+            <article class="tile tile-b">
+              <div class="tile-text">
+                <h3>켜기 전에, 무엇을 보내는지 보여 줍니다</h3>
+                <p>내 대화로 만든 예시에서 가려지는 곳과 보내지 않는 곳을 먼저 확인합니다.</p>
                 <a class="go" href="how.html#consent">화면으로 보기</a>
               </div>
-              <div class="point-shot"><img src="shots/consent-1.webp" width="1008" height="324" style="--w:504px" alt="대화 두 줄을 크게 본 모습. 내가 쓴 글은 오른쪽에서 이름과 전화번호가 가려져 있고, AI 답변 옆에는 보내지 않음이라고 적혀 있다." loading="lazy" decoding="async" /></div>
-            </li>
-            <li class="point">
-              <div class="point-text">
-                <span class="feature-num">03</span>
+              <div class="tile-art pair">
+                <figure><figcaption>내가 쓴 글</figcaption><img src="shots/home-before.webp" width="706" height="228" style="--w:353px" alt="원래 글. 이름과 전화번호가 그대로 있고, 아래에 AI의 답변이 있다." loading="lazy" decoding="async" /></figure>
+                <figure class="is-sent"><figcaption>보내는 글</figcaption><img src="shots/home-after.webp" width="720" height="228" style="--w:360px" alt="보내는 글. 이름과 전화번호가 가려져 있고, AI의 답변 자리에는 보내지 않음이라고 적혀 있다." loading="lazy" decoding="async" /></figure>
+              </div>
+            </article>
+            <article class="tile tile-c">
+              <div class="tile-text">
                 <h3>먼저 검수하고, 알아서 보냅니다</h3>
-                <p>개인정보를 가리고 10분쯤 뒤 자동으로 보냅니다. 그 전에는 지울 수 있습니다.</p>
+                <p>개인정보를 가리고 10분쯤 뒤 자동으로 보냅니다. 그 전에는 지울 수 있고, 민감할 수 있는 글은 내가 허락할 때까지 기다립니다.</p>
                 <a class="go" href="how.html#queue">화면으로 보기</a>
               </div>
-              <div class="point-shot"><img src="shots/queue-2.webp" width="543" height="136" style="--w:272px" alt="보내는 시각과 지우기 단추를 크게 본 모습." loading="lazy" decoding="async" /></div>
-            </li>
-          </ol>
+              <div class="tile-art"><picture><source media="(max-width: 859px)" srcset="shots/queue-1.webp" width="868" height="174" /><img src="shots/home-queue.webp" width="1696" height="501" alt="보내기를 기다리는 글 목록. 글마다 보내는 시각과 지우기 단추가 있고, 건강 표시가 붙은 글은 허락을 기다린다." loading="lazy" decoding="async" /></picture></div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <section id="what" class="soft">
+      <section id="what" class="sent">
         <div class="wrap">
           <div class="section-head">
             <h2>보내는 것, 보내지 않는 것</h2>
-            <p class="lede">오른쪽 칸에 있는 것만 두레온 운영자에게 갑니다. AI와의 대화는 평소처럼 각 AI 회사와 주고받습니다.</p>
+            <p class="lede">'보내는 것'에 적힌 것만 두레온 운영자에게 갑니다. AI와의 대화는 평소처럼 각 AI 회사와 주고받습니다.</p>
           </div>
-          <div class="ledger brief">
-            <div>
-              <h3><i></i>보내지 않는 것</h3>
+          <div class="sent-grid">
+            <div class="sent-yes">
+              <h3>보내는 것</h3>
+              <ul>
+                <li><strong>내가 직접 친 글</strong><span>기부를 켠 뒤 입력창에 친 글입니다. 개인정보는 가리고, 민감할 수 있는 글은 내가 허락해야 보냅니다.</span></li>
+                <li><strong>글과 함께 가는 기록</strong><span>어느 AI와 나눈 대화인지, 몇 번째 글인지, 글자 수, 쓴 시각, 무작위로 만든 번호입니다.</span></li>
+                <li><strong>내가 고르면 더 보태는 것</strong><span>모두 선택이고, 꺼진 채로 시작합니다.</span></li>
+              </ul>
+            </div>
+            <div class="sent-no">
+              <h3>보내지 않는 것</h3>
               <ul>
                 <li>AI의 답변과 AI가 만든 코드</li>
                 <li>붙여 넣은 글과 첨부 파일</li>
                 <li>로그인 정보와 비밀 키</li>
                 <li>기부를 켜지 않은 대화</li>
                 <li>다른 AI와 나눈 대화</li>
-              </ul>
-            </div>
-            <div class="col-give">
-              <h3><i></i>보내는 것</h3>
-              <ul>
-                <li>내가 직접 친 글</li>
-                <li>글과 함께 가는 기록</li>
-                <li>내가 고르면 더 보태는 것</li>
               </ul>
             </div>
           </div>
@@ -209,25 +201,20 @@
         </div>
       </section>
 
-      <section id="download" class="cta">
-        <div class="wrap cta-grid">
-          <div class="cta-text">
-            <h2>내려받기</h2>
-            <p class="lede">무료입니다. 기부는 꺼진 채로 시작합니다.</p>
-            <p class="feature-links"><a href="download.html#install">설치 방법</a><a href="faq.html">자주 묻는 질문</a></p>
-          </div>
-          <div class="getfile">
-              <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="곧 공개합니다">
-                <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
-                <span class="getfile-name">
-                  <strong data-text="downloadWinFile">Dureon-0.1.14-x64.exe</strong>
-                  <small>Windows 10·11 · 64비트 · <span data-text="downloadWinSize">213MB</span></small>
-                </span>
-                <span class="getfile-cta"><span data-cta>내려받기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
-              </a>
-            <p class="getfile-meta"><span>macOS·Linux는 준비 중</span></p>
-            <p class="getfile-after" data-after-download hidden>내려받기가 시작됐습니다. <a href="download.html#install">설치 방법 보기</a></p>
-            <p class="cta-note" data-unless="collectorOpen"><b>지금은 미리보기입니다.</b> 아직 글을 받는 곳을 열지 않아, 보내기 직전까지만 써 볼 수 있습니다. <a href="download.html">자세히</a></p>
+      <section id="download" class="finale">
+        <div class="wrap">
+          <div class="finale-panel">
+            <div>
+              <h2>내려받기</h2>
+              <p class="lede">무료입니다. 기부는 꺼진 채로 시작합니다.</p>
+            </div>
+            <div class="hero-get">
+              <a class="dl" data-getfile="downloadWinUrl" data-pending="곧 공개합니다"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg><span data-cta>Windows용 내려받기</span></a>
+              <p class="dl-meta"><span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span> · <span data-text="downloadWinSize">213MB</span> · Windows 10·11 · <span data-text="version">0.1.14 베타</span> · 무료</p>
+              <p class="dl-links"><span>macOS·Linux는 준비 중</span><a href="download.html#install">설치 방법</a><a href="faq.html">자주 묻는 질문</a></p>
+              <p class="getfile-after" data-after-download hidden>내려받기가 시작됐습니다. <a href="download.html#install">설치 방법 보기</a></p>
+              <p class="cta-note" data-unless="collectorOpen"><b>지금은 미리보기입니다.</b> 아직 글을 받는 곳을 열지 않아, 보내기 직전까지만 써 볼 수 있습니다. <a href="download.html">자세히</a></p>
+            </div>
           </div>
         </div>
       </section>

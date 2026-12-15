@@ -9,8 +9,8 @@ const SITE = {
   downloadWinSize: "213MB",
   // Windows 설치 파일(.exe)을 올린 주소와 그 파일의 SHA-256.
   // 주소가 비어 있으면 내려받기 단추가 "곧 공개합니다"로 나온다.
-  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.8/Dureon-0.1.14-x64.exe",
-  downloadWinSha256: "e8d9cb9ed6222322ce752c80122883527a3d6d98126198b4b95fd3fc468114f8",
+  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.9/Dureon-0.1.14-x64.exe",
+  downloadWinSha256: "f5c945aa2d59f08cbcc9e57523b8febf89efd95f732f8da1a33f66bcf4c2e661",
   // macOS 설치 파일(.dmg)을 올린 주소와 SHA-256. Apple 실리콘용과 Intel용을 따로 적는다.
   // 주소가 비어 있으면 단추가 "준비 중"으로 나온다.
   downloadMacArmUrl: "",

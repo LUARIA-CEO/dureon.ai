@@ -1,0 +1,500 @@
+/* 첫 페이지(index.html, en/index.html)만 쓰는 스타일.
+   큰 제품 화면 하나, 짧은 글, 상자와 번호 없는 구성. 색은 styles.css의 값을 그대로 쓴다. */
+.home {
+  --paper: #f4f2ed;
+  --pad: clamp(0.75rem, 4vw, 3.5rem);
+}
+
+.home main {
+  overflow-x: clip;
+}
+
+.home section {
+  padding-block: clamp(4rem, 9vw, 7rem);
+}
+
+.num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* 첫 화면 */
+.home .hero {
+  padding-block: clamp(3rem, 7vw, 5.5rem) 0;
+}
+
+.home .hero {
+  background: none;
+}
+
+/* styles.css의 예전 .hero-copy(격자)를 쓰지 않는다. */
+.home .hero-copy {
+  display: block;
+  max-width: 46rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6.4vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.hero .lede {
+  max-width: 35rem;
+  margin: 1.4rem auto 0;
+}
+
+.hero-get {
+  margin-top: 2.1rem;
+}
+
+.dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 3.375rem;
+  padding: 0 1.6rem 0 1.3rem;
+  border-radius: 0.875rem;
+  background: var(--ink);
+  color: #fff;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 12px 28px -14px rgba(16, 17, 20, 0.55);
+  transition:
+    transform 0.15s ease,
+    background 0.15s ease;
+}
+
+.dl svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.dl:hover {
+  background: #000;
+  transform: translateY(-1px);
+}
+
+.dl[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.dl-meta {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.dl-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.2rem 1.1rem;
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.dl-links a {
+  color: var(--text);
+  font-weight: 550;
+}
+
+/* 앱 화면: 바탕 위에 실제 화면을 크게 올리고, 설명할 두 곳만 크게 꺼내 보여 준다. */
+.stage-wrap {
+  width: min(86rem, 100%);
+  margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
+  padding-inline: clamp(0.75rem, 3vw, 3rem);
+}
+
+.stage-panel {
+  position: relative;
+  margin: 0;
+  padding: var(--pad);
+  border-radius: clamp(1rem, 2.4vw, 1.75rem);
+  background: var(--paper);
+}
+
+.stage-shot {
+  position: relative;
+}
+
+.app-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(16, 17, 20, 0.1);
+  border-radius: clamp(0.4rem, 1vw, 0.75rem);
+  background: #fff;
+  box-shadow:
+    0 1px 2px rgba(16, 17, 20, 0.05),
+    0 36px 70px -36px rgba(16, 17, 20, 0.35);
+}
+
+.ring {
+  position: absolute;
+  border: 2px solid var(--accent);
+  border-radius: 0.6rem;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent);
+  pointer-events: none;
+}
+
+.ring .num {
+  position: absolute;
+  left: -0.75rem;
+  top: -0.75rem;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+.floats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: var(--pad);
+}
+
+.float {
+  padding: 1rem 1.1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.float img {
+  display: block;
+  width: var(--w);
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.float p {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+  color: var(--text);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.float p .num {
+  margin-top: 0.1rem;
+}
+
+.float b {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+@media (min-width: 1280px) {
+  .floats {
+    display: block;
+    margin: 0;
+  }
+
+  .float {
+    position: absolute;
+    box-shadow: 0 24px 56px -24px rgba(16, 17, 20, 0.4);
+  }
+
+  .float-1 {
+    top: -1.5rem;
+    left: 61%;
+    width: 19rem;
+  }
+
+  .float-2 {
+    left: -2rem;
+    bottom: 2.25rem;
+    width: 26.5rem;
+  }
+}
+
+/* 세 가지 원칙: 상자 없이 굵은 한 줄과 설명 */
+.creed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.creed-grid li {
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--ink);
+}
+
+.creed-grid h3 {
+  font-size: clamp(1.125rem, 1.7vw, 1.3125rem);
+  letter-spacing: -0.025em;
+}
+
+.creed-grid p {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+/* 쓰는 법: 실제 화면 조각을 칸 밖으로 흘려 넣는다 */
+.home .tour {
+  padding-top: 0;
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.6vw, 1.25rem);
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  grid-column: span 12;
+  overflow: hidden;
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.5rem, 3vw, 2.5rem) 0;
+  border-radius: clamp(1rem, 2.4vw, 1.75rem);
+  background: var(--paper);
+}
+
+.tile h3 {
+  font-size: clamp(1.25rem, 2.1vw, 1.5rem);
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.tile-text p {
+  max-width: 31rem;
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.tile-text .go {
+  margin-top: 0.9rem;
+}
+
+.tile-art {
+  margin-top: auto;
+  padding: clamp(1.75rem, 3.5vw, 2.5rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* 화면 그림은 칸 안에 다 들어오게 한다. 좁은 화면에서는 picture가 한 자리만 크게 자른 그림으로 바꾼다. */
+.tile-art > picture > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(16, 17, 20, 0.1);
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 24px 50px -30px rgba(16, 17, 20, 0.35);
+}
+
+.pair {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.pair figure {
+  margin: 0;
+  padding: 0.8rem 0.9rem 0.9rem;
+  border: 1px solid rgba(16, 17, 20, 0.1);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.pair figcaption {
+  margin-bottom: 0.5rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.pair .is-sent {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.pair .is-sent figcaption {
+  color: var(--accent-ink);
+}
+
+.pair img {
+  display: block;
+  width: var(--w);
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 860px) {
+  .tile-a {
+    grid-column: span 7;
+  }
+
+  .tile-b {
+    grid-column: span 5;
+  }
+}
+
+/* 보내는 것, 보내지 않는 것 */
+.home .sent {
+  border-top: 1px solid var(--line);
+}
+
+.sent-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+}
+
+.sent-grid h3 {
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--ink);
+  font-size: 0.9375rem;
+  letter-spacing: -0.01em;
+}
+
+.sent-yes h3 {
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.sent-grid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sent-grid li {
+  padding-block: 1.05rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.sent-yes strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1.1875rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.sent-yes span {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.sent-no li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  padding-block: 0.85rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.sent-no li::before {
+  content: "";
+  flex: none;
+  width: 0.7rem;
+  height: 1.5px;
+  background: currentColor;
+  opacity: 0.6;
+  transform: translateY(-0.3em);
+}
+
+.home .ledger-foot {
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+/* 맨 아래 내려받기 */
+.finale-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(1.75rem, 5vw, 4rem);
+  border-radius: clamp(1rem, 2.4vw, 1.75rem);
+  background: var(--paper);
+}
+
+.finale-panel .lede {
+  margin-top: 0.8rem;
+}
+
+.finale-panel .hero-get {
+  margin-top: 0;
+}
+
+.finale-panel .dl-links {
+  justify-content: flex-start;
+}
+
+.finale-panel .cta-note {
+  margin-top: 1.1rem;
+}
+
+.finale-panel .cta-note {
+  max-width: 30rem;
+}
+
+@media (max-width: 859px) {
+  .creed-grid,
+  .sent-grid,
+  .finale-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .creed-grid {
+    gap: 1.75rem;
+  }
+
+  /* 한 자리만 자른 그림은 원본보다 크게 늘이지 않는다. */
+  .tile-art > picture > img {
+    max-width: 30rem;
+  }
+}
+
+@media (max-width: 699px) {
+  .floats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ring {
+    border-width: 1.5px;
+    border-radius: 0.3rem;
+    box-shadow: none;
+  }
+
+  .ring .num {
+    display: none;
+  }
+
+  .dl {
+    width: 100%;
+    justify-content: center;
+  }
+}
