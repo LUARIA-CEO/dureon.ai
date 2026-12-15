@@ -188,8 +188,15 @@
                 used for evaluation only, because they lean on the AI's output.
               </li>
               <li>
-                <strong>AI replies, generated code and tool output</strong> are never sent. The three
-                providers' terms restrict using their output to build competing models.
+                <strong>AI replies, generated code and tool output</strong> are not sent. The three
+                providers' terms restrict using their output to build competing models. The app is ready
+                to send replies for an AI whose terms allow its replies to be given out, but none of the
+                three does, so no replies are sent today. If such an AI is added, separate consent will be
+                asked.
+              </li>
+              <li>
+                The record of where a text came in the conversation is worked out only from what you wrote
+                and when. Values taken from the AI's replies, such as reply length, are not received.
               </li>
               <li>
                 <strong>Chats with xAI (Grok) and Microsoft Copilot</strong> cannot be donated. Their terms
@@ -209,7 +216,16 @@
             <ul>
               <li>The app is free, has no accounts, and is a beta.</li>
               <li>Donation is optional and off by default. It needs separate consent inside the app.</li>
-              <li>For now, donation is for people living in the Republic of Korea, aged 14 or over.</li>
+              <li>
+                Donation is for people aged 14 or over who live in the Republic of Korea and are using the
+                app in Korea. If you are under 19, please get a parent's or guardian's consent first; they
+                can ask for withdrawal at any time. Text found to have been sent by someone under 14, or
+                from outside Korea, is deleted.
+              </li>
+              <li>
+                "Donation" here means giving free permission to use your text and sending it. It is not a
+                tax-deductible donation, and no donation receipt is issued.
+              </li>
               <li>
                 You donate only text you wrote yourself and are free to give. Do not turn donation on in
                 chats that contain other people's personal data, confidential work material or other
@@ -218,14 +234,32 @@
               <li>
                 You keep your rights in what you wrote. You give the operator a free, non-exclusive
                 permission to store, process and provide donated records to companies and research
-                institutions for training and evaluating Korean-language models.
+                institutions for training and evaluating Korean-language models. The permission lasts until
+                you withdraw. Recipients are bound by contract to use records only for that purpose and not
+                to pass them on. Your text is used without your name, and masking and sorting may change
+                parts of it.
               </li>
               <li>
-                The operator may be paid for providing records. Donors are not paid at present.
+                <strong>The operator may be paid for providing records. Donors are not paid at
+                present.</strong>
               </li>
               <li>
-                You can withdraw at any time. Withdrawn records are deleted and recipients are told to
-                delete them. Text already used to train a model cannot be taken back out of that model.
+                New data such as translations or summaries is made from your text only if you turned on
+                "Let new data be made from my items", and it is labelled as made by AI. Your text goes into
+                a dataset anyone can download only if you turned on "Allow a public dataset", and no sooner
+                than 30 days after it is sent.
+                <strong>Copies of a public dataset that were already downloaded cannot be taken back.</strong>
+              </li>
+              <li>
+                You can withdraw at any time. The text of withdrawn records is deleted (a log that it was
+                deleted is kept) and recipients are told to delete them.
+                <strong>Text already used to train a model cannot be taken back out of that model.</strong>
+              </li>
+              <li>
+                Dureon is a program for talking to AI, and it collects what you typed only in chats where
+                you turned donation on. To remove it, uninstall Dureon under Windows Settings → Apps →
+                Installed apps. The data folder with your records (<code>.donation-client</code> in your
+                user folder) stays behind; withdraw in the app first, then delete that folder.
               </li>
               <li>The source code is MIT-licensed. The Dureon name and mark are not part of that licence.</li>
               <li>Korean law applies.</li>
@@ -235,31 +269,61 @@
             <div class="note" data-unless="collectorOpen">
               <h3>The operator receives no personal data today</h3>
               <p>
-                The public build is a preview with no collection server. Retention, recipients, processors
-                and cross-border transfers will be written into the Korean policy and the in-app consent
+                The public build is a preview, and the operator has not opened a collection server. Unless
+                you enter a server address in settings yourself, the app sends no donation records; do not
+                enter an address that someone else gives you. Retention, recipients, processors and
+                cross-border transfers will be written into the Korean policy and the in-app consent
                 screen before collection starts.
               </p>
             </div>
             <ul>
               <li>
                 <strong>Sent, only from chats where you turned donation on:</strong> text you typed after turning donation on,
-                edit records, which provider the chat was with, a training-or-evaluation flag, consent and
-                policy versions, a random session identifier, typed and pasted character counts, counts of
-                redactions, a timestamp, and a random donor number that is not linked to your name, email or
-                AI account.
+                edit records, which provider the chat was with and which of its terms were checked, a
+                training-or-evaluation flag, consent and policy versions, where in the chat the text came
+                (which message it was, time since your previous message, kind of request, length band,
+                Korean or Latin letters), a random session identifier that changes after 20 items or a
+                day, typed and pasted character counts, counts of redactions, a timestamp, and a random
+                donor number. The operator does not receive your name, email or AI account; what is sent
+                from one computer is grouped under that number.
               </li>
               <li>
-                <strong>Never sent:</strong> AI replies, generated code, tool output, attachments, pasted
-                text, credentials, tokens, API keys, and chats where donation is off.
+                <strong>Sent only if you choose:</strong> marks you put on a waiting item (how it turned
+                out, how hard it was), whether you allowed new data and a public dataset, and an occupation
+                group, field and years of experience, which are kept apart from your text.
+              </li>
+              <li>
+                <strong>Not sent:</strong> AI replies, generated code, tool output, attachments, pasted
+                text (a paste shorter than six characters cannot be told apart from typing), credentials,
+                tokens, API keys, and chats where donation is off.
               </li>
               <li>
                 Personal data in recognisable formats is masked on your device first, items on sensitive
                 topics wait for your explicit approval, and everything else is sent on its own about 10
                 minutes after you write it; until then you can delete it. The collection server masks
-                personal data once more before keeping an item.
+                personal data once more before keeping an item. Masked text is still treated as personal
+                data under the policy.
+              </li>
+              <li>
+                Records are provided to companies and research institutes building Korean-language AI, and
+                the operator may be paid for it. People may read some items to check quality.
+              </li>
+              <li>
+                Withdrawing consent turns donation off in every chat, deletes what was waiting, and asks the
+                server to delete everything sent from this computer. If the server cannot be reached, the
+                app asks again first thing the next time it can.
+              </li>
+              <li>
+                If a personal data breach becomes known, it is announced on this website within 72 hours
+                and reported to Korea's Personal Information Protection Commission. The operator has no
+                contact details for donors, so the notice is given on the website.
               </li>
               <li>Without donation, the app sends the operator nothing, including usage statistics.</li>
-              <li>This website sets no cookies and runs no analytics. Its font is loaded from jsDelivr.</li>
+              <li>
+                This website sets no cookies and runs no analytics. Its font is loaded from jsDelivr, and
+                the site and the installer are hosted on GitHub, so your IP address reaches those services
+                when you open a page or download the file.
+              </li>
             </ul>
 
             <h2 id="security">Security, in short</h2>
@@ -293,7 +357,10 @@
                 Dureon is an unofficial fork based on T3 Code (MIT licence) and is not affiliated with its
                 makers.
               </li>
-              <li>Patent pending in the Republic of Korea. <span data-text="patentApplication"></span></li>
+              <li>
+                Parts of how Dureon collects donations are covered by pending Korean patent
+                applications (Nos. 10-2026-0260625 and 10-2026-0261027).
+              </li>
             </ul>
           </div>
         </div>
@@ -331,7 +398,8 @@
         <div class="foot-legal">
           <p><span data-text="operator"></span></p>
           <p>
-            <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
+            Parts of how Dureon collects donations are covered by pending Korean patent applications
+            (Nos. 10-2026-0260625 and 10-2026-0261027).
           </p>
           <p>
             Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its

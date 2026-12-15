@@ -219,16 +219,21 @@
                 later.
               </p>
             </div>
-            <pre aria-label="Example of one record as it arrives"><span class="dim">// one record, as stored by the server</span>
+            <pre aria-label="Example of one record as it arrives"><span class="dim">// one record, as it arrives</span>
 {
   "recordType": "instruction",
   "content": "… My number is <span class="hl">[phone]</span>.",
   "provider": "openai",
   "usageTag": <span class="hl">"train"</span>,
-  "consentVersion": "consent-v3",
+  "consentVersion": "consent-v5",
+  "termsId": "openai-terms@2026-12-15",
+  "context": { "rules": "context-v1",
+    "turn": 2, "gap": "under1m",
+    "request": "explain",
+    "length": "s", "script": "latin" },
   "piiRemoved": { "phone": <span class="hl">1</span>, "email": 0 }
 }
-<span class="dim">// no field can hold an AI answer</span></pre>
+<span class="dim">// AI answers are not sent today</span></pre>
           </div>
         </div>
       </section>
@@ -273,8 +278,9 @@
               and other AI are not collected. This follows each vendor's published terms.
             </p>
             <p>
-              Whether filtered text still counts as personal data differs by jurisdiction. Local
-              legal review is part of every pilot.
+              Whether filtered text still counts as personal data differs by jurisdiction. In Korea
+              the operator treats masked text as personal data. Local legal review is part of every
+              pilot.
             </p>
           </div>
         </div>
@@ -285,8 +291,9 @@
           <div class="section-head">
             <h2>What works today, and what does not</h2>
             <p class="lede">
-              Checked on 6 December 2026 by installing the Windows build and running a real
-              conversation through it.
+              Checked on 7 December 2026 by installing the Windows build and running a real
+              conversation through it. Automatic sending and the server check were confirmed on the
+              15 December build.
             </p>
           </div>
           <div class="split">
@@ -299,7 +306,7 @@
                 <li>AI answers and pasted text left out</li>
                 <li>
                   Phone numbers, e-mail, addresses, links and passwords masked
-                  <small>Also resident registration, card and account numbers, access keys, IP addresses and the user name in folder paths.</small>
+                  <small>Also resident registration, card and account numbers, access keys, IP addresses, the user name in folder paths, names written with a title or label, and employee numbers.</small>
                 </li>
                 <li>Automatic check on the device, then sent about 10 minutes later</li>
                 <li>Second check on the server before a record is stored</li>
@@ -320,8 +327,8 @@
                   <small>The macOS build is set up but not yet built on a Mac.</small>
                 </li>
                 <li>
-                  Automatic masking of names of people and companies
-                  <small>An address without its city or district is not masked either. Masking accuracy has not been measured yet.</small>
+                  Automatic masking of names written without a title, and company names without a marker such as Inc.
+                  <small>An address without its city or district is not masked either. Accuracy is measured on a synthetic set only (recall 93.9% for all personal data, 81.4% for names), not yet on real input.</small>
                 </li>
                 <li>Donor rewards, in-app tasks, quality scoring</li>
               </ul>
@@ -418,7 +425,8 @@
         <div class="foot-legal">
           <p><span data-text="operator"></span></p>
           <p>
-            <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
+            Parts of how Dureon collects donations are covered by pending Korean patent applications
+            (Nos. 10-2026-0260625 and 10-2026-0261027).
           </p>
           <p>
             Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its

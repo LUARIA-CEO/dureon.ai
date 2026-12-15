@@ -82,7 +82,12 @@
     pumasi? My number is <span class="hl">[phone]</span>.",
   "provider": "openai",
   "usageTag": <span class="hl">"train"</span>,
-  "consentVersion": "consent-v3",
+  "consentVersion": "consent-v5",
+  "termsId": "openai-terms@2026-12-15",
+  "context": { "rules": "context-v1",
+    "turn": 2, "gap": "under1m",
+    "request": "explain",
+    "length": "s", "script": "latin" },
   "inputSource": {
     "typedChars": 60, "pastedChars": 0 },
   "similarityCheck": {
@@ -91,7 +96,7 @@
   "piiRemoved": {
     "phone": <span class="hl">1</span>, "email": 0, "rrn": 0 }
 }
-<span class="dim">// no field can hold an AI answer</span></pre>
+<span class="dim">// AI answers are not sent today</span></pre>
           </div>
         </div>
       </section>
@@ -99,19 +104,19 @@
       <section id="record" class="soft">
         <div class="wrap">
           <div class="section-head">
-            <h2>Each record carries its own evidence</h2>
+            <h2>Each record comes with its source and permitted use</h2>
             <p class="lede">
-              Source, scope of consent, handling of personal data and exclusion of AI output can
-              each be checked from values inside the record.
+              When a record arrives, the collection server checks source, scope of consent, masking
+              of personal data and exclusion of AI output from values inside the record.
             </p>
           </div>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>Value on the record</th>
+                  <th>Value sent from the device to the server</th>
                   <th>Meaning</th>
-                  <th>How the recipient uses it</th>
+                  <th>Use</th>
                 </tr>
               </thead>
               <tbody>
@@ -131,6 +136,16 @@
                   <td data-label="Use">Checking the scope of consent</td>
                 </tr>
                 <tr>
+                  <td><code>termsId</code></td>
+                  <td data-label="Meaning">Which AI service terms were checked when the text was taken</td>
+                  <td data-label="Use">If the terms change, records are found by this value and taken out of the bundles</td>
+                </tr>
+                <tr>
+                  <td><code>context</code></td>
+                  <td data-label="Meaning">Which message it was in the conversation, the gap since the previous one, the kind of request, length and script. Worked out only from what the donor wrote and when</td>
+                  <td data-label="Use">Shows where the text came in the conversation without the AI's answers</td>
+                </tr>
+                <tr>
                   <td><code>inputSource</code></td>
                   <td data-label="Meaning">Characters typed and characters pasted. Pasted text is never put in a record</td>
                   <td data-label="Use">Grounds for saying a person wrote it</td>
@@ -143,18 +158,26 @@
                 <tr>
                   <td><code>piiRemoved</code></td>
                   <td data-label="Meaning">How many personal details were masked on the device, by type</td>
-                  <td data-label="Use">A record that pseudonymisation was carried out</td>
+                  <td data-label="Use">A record of what was masked</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p class="hero-note gap-top">
+            The recipient gets the text with the record type, the permitted use, the AI company, the
+            month received and the position information (context). Evaluation sets also carry the marks
+            a donor added, and items from donors who told their occupation carry it (widened when fewer
+            than five share it). The other values are used by the collection server to check a record
+            when it arrives and are not passed on.
+          </p>
 
           <div class="two gap-top-lg">
             <div class="stack">
               <h3>A withdrawal stays in the ledger</h3>
               <p>
                 When a donor withdraws, the collection server deletes that donor's text. The text
-                is gone. What remains is when it was received and when it was deleted.
+                is deleted. What remains is a processing log: the record number, its type, when it
+                was received and when it was deleted.
               </p>
               <p>
                 Withdrawn records drop out of the next edition of a dataset. How often that happens
@@ -174,7 +197,10 @@ score_cancelled     <span class="dim">score cancelled</span></pre>
         <div class="wrap">
           <div class="section-head">
             <h2>What works today, and what does not</h2>
-            <p class="lede">Checked on 7 December 2026 by installing the Windows build.</p>
+            <p class="lede">
+              Checked on 7 December 2026 by installing the Windows build. Automatic sending and the
+              server check were confirmed on the 15 December build.
+            </p>
           </div>
           <div class="split">
             <div class="col-ok">
@@ -189,7 +215,7 @@ score_cancelled     <span class="dim">score cancelled</span></pre>
                 <li>AI answers and pasted text left out</li>
                 <li>
                   Phone numbers, e-mail, addresses, links and passwords masked
-                  <small>Also resident registration, card and account numbers, access keys, IP addresses and the user name in folder paths.</small>
+                  <small>Also resident registration, card and account numbers, access keys, IP addresses, the user name in folder paths, names written with a title or label, and employee numbers.</small>
                 </li>
                 <li>Automatic check on the device, sent about 10 minutes later, deletable until then</li>
                 <li>Second check on the server; status shown for each sent item</li>
@@ -222,8 +248,8 @@ score_cancelled     <span class="dim">score cancelled</span></pre>
                   <small>Wired up; not yet checked on the installed build.</small>
                 </li>
                 <li>
-                  Automatic masking of names of people and companies
-                  <small>An address without its city or district is not masked either. Masking accuracy has not been measured yet.</small>
+                  Automatic masking of names written without a title, and company names without a marker such as Inc.
+                  <small>Measured on a synthetic set only: recall is 93.9% for all personal data and 81.4% for names. The rules were adjusted after looking at that set, and nothing has been measured on real input yet.</small>
                 </li>
                 <li>Donor rewards, in-app tasks, server-side quality scoring</li>
               </ul>
@@ -315,9 +341,8 @@ score_cancelled     <span class="dim">score cancelled</span></pre>
             <div>
               <h3>Public data programmes</h3>
               <p>
-                In Korea, we take part as a supplier in shared-data programmes for domestic models.
-                The selected model-building teams and their investors cannot take that role, which
-                leaves room for a neutral operator.
+                In Korea, we aim to take part as a supplier in shared-data programmes for domestic
+                models. We have not taken part in one yet.
               </p>
             </div>
             <div>
@@ -458,7 +483,8 @@ score_cancelled     <span class="dim">score cancelled</span></pre>
         <div class="foot-legal">
           <p><span data-text="operator"></span></p>
           <p>
-            <span>Patent pending in the Republic of Korea.</span> <span data-text="patentApplication"></span>
+            Parts of how Dureon collects donations are covered by pending Korean patent applications
+            (Nos. 10-2026-0260625 and 10-2026-0261027).
           </p>
           <p>
             Dureon is an unofficial fork of T3 Code (MIT licence) and is not affiliated with its

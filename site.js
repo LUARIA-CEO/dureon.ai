@@ -9,8 +9,8 @@ const SITE = {
   downloadWinSize: "213MB",
   // Windows 설치 파일(.exe)을 올린 주소와 그 파일의 SHA-256.
   // 주소가 비어 있으면 내려받기 단추가 "곧 공개합니다"로 나온다.
-  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.6/Dureon-0.1.14-x64.exe",
-  downloadWinSha256: "dd7fcea15d6e1794bd1d595967da89333dbb74490af8ea658c60bc6ff36f2c5c",
+  downloadWinUrl: "https://github.com/LUARIA-CEO/dureon/releases/download/v0.1.14-beta.7/Dureon-0.1.14-x64.exe",
+  downloadWinSha256: "8e328d1a7393b00a772578ef9a1bebd1b29ae3db90c43c499be552d10a5f7c1b",
   // macOS 설치 파일(.dmg)을 올린 주소와 SHA-256. Apple 실리콘용과 Intel용을 따로 적는다.
   // 주소가 비어 있으면 단추가 "준비 중"으로 나온다.
   downloadMacArmUrl: "",
@@ -38,9 +38,10 @@ const SITE = {
   recipients: "",
   processors: "",
   overseas: "",
-  // 특허 출원번호. 예: "출원번호 10-2026-0000000". 비워 두면 "특허출원(심사 중)"만 나온다.
-  // 등록 전에는 "특허"나 "특허받은"이라고 쓰지 않는다.
-  patentApplication: "",
+  // 특허 출원 표시. 한국어 바닥글의 "…일부는 특허출원 중입니다." 뒤에 나온다.
+  // 심사청구를 한 출원에만 "(심사중)"을 붙인다. 등록 전에는 "특허"나 "특허받은"이라고 쓰지 않는다.
+  // 영문 쪽 바닥글과 en/legal.html에는 출원번호를 글자로 직접 적어 두었다. 번호가 바뀌면 함께 고친다.
+  patentApplication: "특허출원(심사중) 제10-2026-0260625호 · 특허출원 제10-2026-0261027호",
   // 수집 서버를 열고 앱에 그 주소를 넣어 배포했으면 true. false면 "미리보기" 안내가 나온다.
   collectorOpen: false,
 };
