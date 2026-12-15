@@ -86,19 +86,14 @@ for (const card of document.querySelectorAll("[data-getfile]")) {
   }
 }
 
-// 머리글의 내려받기 단추. Windows에서는 누르면 바로 설치 파일을 받고,
-// 다른 컴퓨터와 휴대폰에서는 원래 링크(내려받기 구역)로 간다.
-if (os === "win" && SITE.downloadWinUrl) {
-  for (const button of document.querySelectorAll("[data-download]")) {
-    button.dataset.section = button.getAttribute("href");
-    button.setAttribute("href", SITE.downloadWinUrl);
-  }
-}
-// 파일을 받기 시작하면 설치 방법이 보이는 곳으로 옮겨 준다(첫 화면에서만).
-for (const link of document.querySelectorAll("[data-download], [data-getfile]")) {
+// 파일을 받기 시작하면 설치 순서를 알려 준다. 내려받기 쪽에서는 설치 순서(#install)로 옮기고,
+// 첫 페이지에서는 카드 아래에 설치 방법으로 가는 한 줄(data-after-download)을 보여 준다.
+// 쪽을 옮기면 막 시작한 내려받기가 끊길 수 있어서 다른 쪽으로 보내지는 않는다.
+for (const link of document.querySelectorAll("[data-getfile]")) {
   link.addEventListener("click", () => {
-    if (link.getAttribute("href") !== SITE.downloadWinUrl) return;
+    if (!SITE.downloadWinUrl || link.getAttribute("href") !== SITE.downloadWinUrl) return;
     if (document.getElementById("install")) setTimeout(() => (location.hash = "#install"), 400);
+    for (const note of link.parentElement.querySelectorAll("[data-after-download]")) note.hidden = false;
   });
 }
 

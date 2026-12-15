@@ -1,6 +1,7 @@
-/* 첫 화면(index.html, en/index.html) 전용 스타일. 공통 값과 머리글·바닥글은 styles.css에 있다.
-   구성: 첫 화면(내려받기 파일 카드 + 앱 화면) → 기능 세 줄(앱 화면과 함께) → 나가는 것/남는 것
-   → 기부 순서 → 우리말 데이터 → 질문 → 내려받기와 설치. */
+/* 기부자용 쪽(index, how, data, faq, download와 en/의 같은 쪽) 전용 스타일.
+   공통 값과 머리글·바닥글은 styles.css에 있다.
+   첫 페이지: 첫 화면(내려받기 파일 카드 + 앱 화면) → 쓰는 법 세 줄 → 보내는 것 요약 → 우리말 데이터 → 내려받기.
+   자세한 내용은 딸린 쪽에 있다: how(앱 화면 세 장), data(보내는 것 전체), faq(질문), download(설치). */
 
 /* ── 첫 화면 ─────────────────────────────────────────────── */
 .top {
@@ -759,6 +760,221 @@
   font-size: 1.125rem;
 }
 
+/* ── 좁은 화면의 메뉴: 머리글 아래 한 줄 ─────────────────── */
+.tabs {
+  display: none;
+}
+
+/* ── 딸린 쪽의 머리 ──────────────────────────────────────── */
+.page-head {
+  padding-block: clamp(2.25rem, 5.5vw, 4rem) clamp(2rem, 4.5vw, 3rem);
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, #fbfaf8 0%, #ffffff 62%);
+}
+
+.page-head .wrap {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.page-head h1 {
+  font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+  line-height: 1.18;
+  letter-spacing: -0.036em;
+}
+
+.page-head .lede {
+  max-width: 42rem;
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--text);
+}
+
+.page-head + section {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+/* ── 첫 페이지: 쓰는 법 세 줄 ───────────────────────────── */
+.points {
+  display: grid;
+  gap: clamp(0.9rem, 2vw, 1.25rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.point {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+  padding: clamp(1rem, 2.4vw, 1.5rem);
+  padding-left: clamp(1.25rem, 3.2vw, 2.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.point-text {
+  display: grid;
+  gap: 0.6rem;
+  justify-items: start;
+}
+
+.point-text h3 {
+  font-size: clamp(1.25rem, 2.1vw, 1.5rem);
+  line-height: 1.3;
+}
+
+.point-text p {
+  color: var(--text);
+}
+
+/* 앱 화면에서 잘라 온 조각을 옅은 바탕 한가운데에 놓는다. */
+.point-shot {
+  display: grid;
+  place-items: center;
+  min-height: 11.5rem;
+  padding: clamp(0.9rem, 2.4vw, 1.75rem);
+  border-radius: calc(var(--radius) - 0.25rem);
+  background: #f5f3ef;
+}
+
+.point-shot img {
+  display: block;
+  width: min(100%, var(--w, 100%));
+  height: auto;
+  border: 1px solid #e3e1dc;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px rgba(16, 17, 20, 0.05), 0 16px 32px -24px rgba(16, 17, 20, 0.4);
+}
+
+/* 다음 쪽으로 가는 글자 링크 */
+.go {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.go::after {
+  content: "→";
+  transition: transform 0.15s ease;
+}
+
+.go:hover::after {
+  transform: translateX(0.15rem);
+}
+
+/* ── 첫 페이지: 보내는 것 요약 ──────────────────────────── */
+.ledger-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+  margin-top: 1.1rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.ledger-foot span {
+  flex: 1 1 26rem;
+}
+
+/* ── 첫 페이지: 맨 아래 내려받기 ────────────────────────── */
+.cta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.cta-text {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.cta-note {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.cta-note b {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.getfile-after {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ── 자주 묻는 질문 쪽의 묶음 제목 ──────────────────────── */
+.faq-group {
+  margin: clamp(2.25rem, 5vw, 3.25rem) 0 0.5rem;
+  font-size: 1.125rem;
+  letter-spacing: -0.02em;
+}
+
+.faq-group:first-child {
+  margin-top: 0;
+}
+
+/* ── 딸린 쪽 맨 아래: 다음에 볼 쪽 ──────────────────────── */
+section.next {
+  padding-block: clamp(2rem, 5vw, 3.25rem) clamp(3rem, 7vw, 5rem);
+}
+
+.next .wrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.next a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.15rem 1rem;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+
+.next a:hover {
+  border-color: var(--ink);
+}
+
+.next small {
+  grid-column: 1;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.next strong {
+  grid-column: 1;
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.next svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--muted);
+}
+
 /* ── 좁은 화면 ───────────────────────────────────────────── */
 @media (max-width: 1000px) {
   .top-grid {
@@ -782,10 +998,67 @@
   .feature-text {
     position: static;
   }
+
+  .cta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 머리글의 글자 메뉴가 사라지는 너비(styles.css와 같은 900px)부터 아래 한 줄 메뉴를 보여 준다. */
+@media (max-width: 900px) {
+  .tabs {
+    display: flex;
+    gap: 1.4rem;
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+    border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tabs a {
+    flex: none;
+    padding-block: 0.7rem 0.6rem;
+    border-bottom: 2px solid transparent;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .tabs a[aria-current="page"] {
+    border-bottom-color: var(--ink);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* 머리글이 두 줄이 되므로 쪽 안 이동이 그만큼 더 내려서 멈추게 한다. */
+  html:has(.tabs) {
+    scroll-padding-top: 7.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .point {
+    grid-template-columns: 1fr;
+    padding: 1.1rem;
+  }
+
+  .point-shot {
+    min-height: 0;
+  }
 }
 
 @media (max-width: 640px) {
   .ledger {
+    grid-template-columns: 1fr;
+  }
+
+  .next .wrap {
     grid-template-columns: 1fr;
   }
 

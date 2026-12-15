@@ -29,7 +29,7 @@
       href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
     />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="home.css?v=8" />
+    <link rel="stylesheet" href="home.css?v=9" />
   </head>
   <body class="home">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -45,13 +45,18 @@
           두레온
         </a>
         <nav class="nav" aria-label="주요 메뉴">
-          <a href="#features">쓰는 법</a>
-          <a href="#what">보내는 것</a>
-          <a href="#faq">자주 묻는 질문</a>
+          <a href="how.html">쓰는 법</a>
+          <a href="data.html">보내는 것</a>
+          <a href="faq.html">자주 묻는 질문</a>
           <a class="lang" href="en/index.html" hreflang="en" lang="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" /></svg>English</a>
-          <a class="button" href="#download" data-download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg>내려받기</a>
+          <a class="button" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" /></svg>내려받기</a>
         </nav>
       </div>
+      <nav class="tabs" aria-label="쪽 이동">
+        <a href="how.html">쓰는 법</a>
+        <a href="data.html">보내는 것</a>
+        <a href="faq.html">자주 묻는 질문</a>
+      </nav>
     </header>
 
     <main id="main">
@@ -75,12 +80,10 @@
               </a>
               <p class="getfile-meta">
                 <span>macOS·Linux는 준비 중</span>
-                <a href="#install">설치 방법</a>
-                <a href="#faq">처음이라면</a>
+                <a href="download.html#install">설치 방법</a>
+                <a href="faq.html">처음이라면</a>
               </p>
-              <p class="getfile-meta">
-                <span>모은 글은 한국어 AI를 만드는 기업·기관에 제공하고, 운영자는 그 대가를 받을 수 있습니다. 기부자에게 드리는 대가와 기부금 영수증은 없습니다.</span>
-              </p>
+              <p class="getfile-after" data-after-download hidden>내려받기가 시작됐습니다. <a href="download.html#install">설치 방법 보기</a></p>
               <p class="getfile-handheld" data-handheld hidden>설치 파일은 Windows 컴퓨터용입니다. 컴퓨터에서 dureon.ai를 열어 받아 주세요.</p>
             </div>
             <ul class="top-facts">
@@ -113,102 +116,39 @@
       </section>
 
       <section id="features">
-        <div class="wrap features">
-          <article class="feature" id="connect">
-            <div class="feature-text">
-              <span class="feature-num">01</span>
-              <h2>쓰던 AI를<br />그대로 씁니다</h2>
-              <p>Codex, Claude Code, Antigravity를 한 화면에서 씁니다. 쓰던 계정으로 로그인하고, 요금도 쓰던 그대로 각 회사에 냅니다. 두레온은 무료입니다.</p>
-              <p class="feature-links">
-                <a href="ai-services.html">AI 서비스와 약관</a>
-                <a data-href="sourceUrl">소스 코드</a>
-              </p>
-            </div>
-            <figure class="shot">
-              <div class="window">
-                <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
-                <div class="stage">
-                  <img src="shots/connect.webp" width="1600" height="1185" alt="두레온 시작 화면 전체. AI 목록과 데이터 기부 안내에 번호 테두리가 있다." loading="lazy" decoding="async" />
-                  <span class="spot" style="left:20.74%;top:28.33%;width:74.32%;height:15.50%" aria-hidden="true"><i>1</i></span>
-                  <span class="spot" style="left:20.74%;top:75.17%;width:74.32%;height:9.00%" aria-hidden="true"><i>2</i></span>
-                </div>
-                <p class="window-cap">처음 실행하면 나오는 화면</p>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>이렇게 씁니다</h2>
+          </div>
+          <ol class="points">
+            <li class="point">
+              <div class="point-text">
+                <span class="feature-num">01</span>
+                <h3>쓰던 AI를 그대로 씁니다</h3>
+                <p>쓰던 계정으로 로그인합니다. 요금도 쓰던 그대로이고, 두레온은 무료입니다.</p>
+                <a class="go" href="how.html#connect">화면으로 보기</a>
               </div>
-              <ol class="zooms">
-                <li class="zoom">
-                  <img src="shots/connect-1.webp" width="1236" height="214" style="--w:618px" alt="AI 목록을 크게 본 모습. Codex는 준비됨, Claude는 로그인 단추가 있다." loading="lazy" decoding="async" />
-                  <p><i>1</i><span>쓰던 AI를 그대로 씁니다. <b>준비됨</b>이면 바로 쓸 수 있고, 아니면 <b>로그인</b>을 눌러 쓰던 계정으로 들어갑니다.</span></p>
-                </li>
-                <li class="zoom">
-                  <img src="shots/connect-2.webp" width="1236" height="136" style="--w:618px" alt="데이터 기부 안내를 크게 본 모습. 기부는 꺼진 채로 시작한다고 적혀 있다." loading="lazy" decoding="async" />
-                  <p><i>2</i><span>기부는 <b>꺼진 채로</b> 시작합니다. 내가 켜기 전에는 아무것도 보내지 않습니다.</span></p>
-                </li>
-              </ol>
-            </figure>
-          </article>
-
-          <article class="feature flip">
-            <div class="feature-text">
-              <span class="feature-num">02</span>
-              <h2>기부는<br />내가 켤 때만 합니다</h2>
-              <p>기부는 꺼진 채로 시작합니다. 대화에서 기부를 켜면, 무엇을 보내게 되는지 내 대화로 먼저 보여 줍니다. 내가 직접 친 글과, 그 글이 대화에서 몇 번째였는지 같은 짧은 기록만 보냅니다. AI의 답변은 보내지 않습니다.</p>
-            </div>
-            <figure class="shot">
-              <div class="window">
-                <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
-                <div class="stage">
-                  <img src="shots/consent.webp" width="1600" height="1600" alt="기부를 켜기 전에 확인하세요 화면 전체. 왼쪽은 원래 대화, 오른쪽은 보낼 내용이고 두 군데에 번호 테두리가 있다." loading="lazy" decoding="async" />
-                  <span class="spot" style="left:2.73%;top:54.43%;width:94.53%;height:15.89%" aria-hidden="true"><i>1</i></span>
-                  <span class="spot" style="left:2.73%;top:87.24%;width:94.53%;height:11.20%" aria-hidden="true"><i>2</i></span>
-                </div>
-                <p class="window-cap">처음 기부를 켤 때 나오는 화면</p>
+              <div class="point-shot"><img src="shots/connect-0.webp" width="552" height="214" style="--w:276px" alt="AI 목록을 크게 본 모습. Codex와 Claude가 나란히 있다." loading="lazy" decoding="async" /></div>
+            </li>
+            <li class="point">
+              <div class="point-text">
+                <span class="feature-num">02</span>
+                <h3>기부는 내가 켤 때만 합니다</h3>
+                <p>꺼진 채로 시작합니다. 켜기 전에 무엇을 보내게 되는지 내 대화로 먼저 보여 줍니다.</p>
+                <a class="go" href="how.html#consent">화면으로 보기</a>
               </div>
-              <ol class="zooms">
-                <li class="zoom">
-                  <img src="shots/consent-1.webp" width="1008" height="324" style="--w:504px" alt="대화 두 줄을 크게 본 모습. 내가 쓴 글은 오른쪽에서 이름과 전화번호가 가려져 있고, AI 답변 옆에는 보내지 않음이라고 적혀 있다." loading="lazy" decoding="async" />
-                  <p><i>1</i><span>왼쪽은 원래 대화, 오른쪽은 보낼 내용입니다. 내 글에서 이름과 전화번호는 <b>[이름]</b>, <b>[전화번호]</b>로 가려지고, AI의 답변은 <b>보내지 않음</b>으로 나옵니다.</span></p>
-                </li>
-                <li class="zoom">
-                  <img src="shots/consent-2.webp" width="1048" height="234" style="--w:524px" alt="화면 아래쪽을 크게 본 모습. 확인란과 동의하고 기부 켜기 단추가 있다." loading="lazy" decoding="async" />
-                  <p><i>2</i><span>내용을 보고 확인란에 표시한 뒤 <b>동의하고 기부 켜기</b>를 눌러야 켜집니다. 취소하면 아무것도 보내지 않습니다.</span></p>
-                </li>
-              </ol>
-            </figure>
-          </article>
-
-          <article class="feature">
-            <div class="feature-text">
-              <span class="feature-num">03</span>
-              <h2>먼저 검수하고,<br />알아서 보냅니다</h2>
-              <p>내 컴퓨터가 먼저 검수합니다. AI 답변과 붙여 넣은 글은 빼고 개인정보는 가립니다. 통과한 글은 10분쯤 뒤 자동으로 보내고, 받는 서버가 같은 방식으로 한 번 더 가려 보관합니다. 기다리는 동안에는 글을 지우거나, 잘 풀렸는지 표시를 붙일 수 있습니다.</p>
-            </div>
-            <figure class="shot">
-              <div class="window">
-                <div class="window-bar"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.5s-9-5.4-9-11.8a5.1 5.1 0 0 1 9-3.3 5.1 5.1 0 0 1 9 3.3c0 6.4-9 11.8-9 11.8Z"/></svg>Dureon (Beta)</span><span class="ctl" aria-hidden="true"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M1 5h8"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="1.5" width="7" height="7"/></svg></i><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1"><path d="m1.5 1.5 7 7m0-7-7 7"/></svg></i></span></div>
-                <div class="stage">
-                  <img src="shots/queue.webp" width="1600" height="1036" alt="설정의 데이터 기부 화면 전체. 보내기를 기다리는 글 두 건과 보낸 글 두 건이 있고, 세 군데에 번호 테두리가 있다." loading="lazy" decoding="async" />
-                  <span class="spot" style="left:10.87%;top:22.26%;width:50.34%;height:16.43%" aria-hidden="true"><i>1</i></span>
-                  <span class="spot" style="left:66.82%;top:25.53%;width:23.97%;height:9.89%" aria-hidden="true"><i>2</i></span>
-                  <span class="spot" style="left:10.87%;top:37.63%;width:50.34%;height:22.70%" aria-hidden="true"><i>3</i></span>
-                </div>
-                <p class="window-cap">설정 → 데이터 기부</p>
+              <div class="point-shot"><img src="shots/consent-1.webp" width="1008" height="324" style="--w:504px" alt="대화 두 줄을 크게 본 모습. 내가 쓴 글은 오른쪽에서 이름과 전화번호가 가려져 있고, AI 답변 옆에는 보내지 않음이라고 적혀 있다." loading="lazy" decoding="async" /></div>
+            </li>
+            <li class="point">
+              <div class="point-text">
+                <span class="feature-num">03</span>
+                <h3>먼저 검수하고, 알아서 보냅니다</h3>
+                <p>개인정보를 가리고 10분쯤 뒤 자동으로 보냅니다. 그 전에는 지울 수 있습니다.</p>
+                <a class="go" href="how.html#queue">화면으로 보기</a>
               </div>
-              <ol class="zooms">
-                <li class="zoom">
-                  <img src="shots/queue-1.webp" width="868" height="174" style="--w:434px" alt="기다리는 글 한 건을 크게 본 모습. 보낼 글 아래에 함께 가는 기록이 있고, 잘 풀렸는지와 어려웠는지를 고르는 칸이 있다." loading="lazy" decoding="async" />
-                  <p><i>1</i><span>보낼 글과, 함께 가는 짧은 기록입니다. 아래 칸에서 <b>잘 풀렸는지</b>, <b>어려웠는지</b>를 표시해 둘 수 있습니다.</span></p>
-                </li>
-                <li class="zoom">
-                  <img src="shots/queue-2.webp" width="543" height="136" style="--w:272px" alt="보내는 시각과 지우기 단추를 크게 본 모습." loading="lazy" decoding="async" />
-                  <p><i>2</i><span>적힌 시각에 자동으로 보냅니다. 그 전에 <b>지우기</b>를 누르면 보내지 않습니다.</span></p>
-                </li>
-                <li class="zoom">
-                  <img src="shots/queue-3.webp" width="868" height="245" style="--w:434px" alt="건강 표시가 붙은 글을 크게 본 모습. 허락하기 전에는 보내지 않는다고 적혀 있고 이메일 주소는 가려져 있다." loading="lazy" decoding="async" />
-                  <p><i>3</i><span>건강처럼 민감할 수 있는 글은 따로 표시하고, 내가 허락하기 전에는 보내지 않습니다. 이메일 주소는 <b>[이메일]</b>로 가렸습니다.</span></p>
-                </li>
-              </ol>
-            </figure>
-          </article>
+              <div class="point-shot"><img src="shots/queue-2.webp" width="543" height="136" style="--w:272px" alt="보내는 시각과 지우기 단추를 크게 본 모습." loading="lazy" decoding="async" /></div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -218,89 +158,27 @@
             <h2>보내는 것, 보내지 않는 것</h2>
             <p class="lede">오른쪽 칸에 있는 것만 두레온 운영자에게 갑니다. AI와의 대화는 평소처럼 각 AI 회사와 주고받습니다.</p>
           </div>
-          <div class="ledger">
+          <div class="ledger brief">
             <div>
               <h3><i></i>보내지 않는 것</h3>
               <ul>
                 <li>AI의 답변과 AI가 만든 코드</li>
-                <li>붙여 넣은 글과 첨부 파일
-                  <small>여섯 글자가 안 되는 짧은 붙여넣기는 가려내지 못합니다.</small></li>
+                <li>붙여 넣은 글과 첨부 파일</li>
                 <li>로그인 정보와 비밀 키</li>
                 <li>기부를 켜지 않은 대화</li>
-                <li>다른 AI와 나눈 대화
-                  <small>지금은 Codex, Claude Code, Antigravity 대화만 기부할 수 있습니다.</small></li>
+                <li>다른 AI와 나눈 대화</li>
               </ul>
             </div>
             <div class="col-give">
               <h3><i></i>보내는 것</h3>
               <ul>
-                <li>
-                  내가 직접 친 글
-                  <small>기부를 켠 뒤 입력창에 친 글입니다. 전화번호 같은 개인정보는 가리고, 건강·정치·종교처럼 민감할 수 있는 글은 내가 허락해야 보냅니다.</small>
-                </li>
-                <li>
-                  글과 함께 가는 기록
-                  <small>어느 AI와 나눈 대화인지, 대화에서 몇 번째 글인지, 글자 수, 글을 쓴 시각, 무작위로 만든 번호입니다. AI의 답변을 보고 정하는 값은 없습니다.</small>
-                  <details class="more">
-                    <summary>기록 자세히 보기</summary>
-                    <ul>
-                      <li>
-                        어느 AI와 나눈 대화인지
-                        <small>AI마다 약관이 달라서 학습용인지 평가용인지, 어느 약관을 확인하고 받은 글인지를 함께 적습니다. 약관이 바뀌어 더 쓸 수 없게 된 글은 묶음에서 빼고, 이미 준 곳에는 빼 달라고 알립니다.</small>
-                      </li>
-                      <li>
-                        글이 대화의 어디쯤에 있었는지
-                        <small>AI의 답변을 보내지 않으니 대신 적는 기록입니다. 기부를 켠 뒤 몇 번째 글인지(200번째까지만 셉니다), 앞 글을 쓰고 얼마나 지났는지(1분 안, 10분 안, 1시간 안, 그보다 뒤), 무엇을 부탁하는 글인지(설명, 작성, 수정, 확인, 바로잡기, 좋다는 답, 싫다는 답, 그 밖), 길이가 어느 정도인지(다섯 구간), 한글인지 영문인지입니다. 정해진 목록에서 고르는 값이고, 내가 쓴 글과 시각만 보고 정합니다.</small>
-                      </li>
-                      <li>직접 친 글자 수와 붙여 넣은 글자 수</li>
-                      <li>가린 개인정보의 개수, 글을 쓴 시각</li>
-                      <li>
-                        대화마다 무작위로 붙인 번호
-                        <small>같은 대화에서 나온 글을 묶는 데 씁니다. 대화 제목과는 관계가 없습니다. 글 20개를 보내거나 하루가 지나면 새 번호로 바뀝니다. 설정에서 "대화의 글을 순서대로 묶기"를 끄면 글마다 다른 번호가 붙습니다.</small>
-                      </li>
-                      <li>
-                        무작위로 만든 기부자 번호
-                        <small>운영자는 이름, 이메일, AI 계정을 받지 않습니다. 같은 컴퓨터에서 보낸 글은 이 번호로 묶입니다. 철회할 때 씁니다.</small>
-                      </li>
-                    </ul>
-                  </details>
-                </li>
-                <li>
-                  내가 고르면 더 보태는 것
-                  <small>모두 선택이고, 꺼진 채로 시작합니다. 표시는 기다리는 글에서 고르고, 나머지는 설정의 "더 보태기(선택)"에서 켭니다.</small>
-                  <details class="more">
-                    <summary>선택 항목 보기</summary>
-                    <ul>
-                      <li>
-                        글에 붙이는 표시
-                        <small>보내기를 기다리는 글마다 잘 풀렸는지(풀림, 조금 풀림, 안 풀림)와 얼마나 어려운 부탁이었는지(쉬움, 보통, 어려움)를 고를 수 있습니다. 글자를 쓰는 칸은 없습니다. 이 표시는 평가용으로만 씁니다.</small>
-                      </li>
-                      <li>
-                        내 글로 새 자료 만들기
-                        <small>번역이나 요약처럼 내 글을 바탕으로 새 자료를 만들어도 된다는 허락입니다. 글을 철회하면 그 글로 만든 자료도 함께 지웁니다.</small>
-                      </li>
-                      <li>
-                        공개 자료에 싣기
-                        <small>누구나 받을 수 있는 공개 자료에 내 글을 실어도 된다는 허락입니다. 보낸 지 30일이 지난 글만 싣습니다. 철회하면 다음 판부터 빼고 뺀 글의 목록을 알립니다. 이미 누군가 내려받은 사본은 되돌릴 수 없습니다.</small>
-                      </li>
-                      <li>
-                        나에 대해 알려 주기
-                        <small>직업군, 분야, 경력을 목록에서 고릅니다. 글과는 따로 보관하고, 같은 조합을 고른 사람이 5명이 안 되면 더 넓은 묶음으로 바꾸거나 뺍니다.</small>
-                      </li>
-                    </ul>
-                  </details>
-                </li>
+                <li>내가 직접 친 글</li>
+                <li>글과 함께 가는 기록</li>
+                <li>내가 고르면 더 보태는 것</li>
               </ul>
             </div>
           </div>
-          <div class="note gap-top">
-            <h3>다른 사람 이야기는 기부하지 마세요</h3>
-            <p>사람 이름, 회사 이름, 주소는 두 번 가려도 남을 때가 있습니다. 다른 사람의 개인정보나 회사 비밀이 있는 대화에서는 기부를 켜지 마세요. 보낸 글은 설정에서 보고 지워 달라고 요청할 수 있습니다.</p>
-          </div>
-          <div class="note gap-top">
-            <h3>모은 글은 기업·기관에 제공합니다</h3>
-            <p>모은 글은 한국어 AI를 만드는 기업·기관에 제공하고, 운영자는 그 대가를 받을 수 있습니다. 기부자에게 드리는 대가는 지금 없습니다. 세금 공제를 받는 기부금이 아니어서 기부금 영수증은 없습니다.</p>
-          </div>
+          <p class="ledger-foot"><span>모은 글은 한국어 AI를 만드는 기업·기관에 제공하고, 운영자는 그 대가를 받을 수 있습니다. 기부자에게 드리는 대가와 기부금 영수증은 없습니다.</span> <a class="go" href="data.html">자세히 보기</a></p>
         </div>
       </section>
 
@@ -331,114 +209,14 @@
         </div>
       </section>
 
-      <section id="faq">
-        <div class="wrap narrow">
-          <div class="section-head">
-            <h2>자주 묻는 질문</h2>
-          </div>
-          <div class="faq">
-            <details>
-              <summary>두레온은 어떤 프로그램인가요?</summary>
-              <p>AI에게 글로 일을 부탁하는 컴퓨터 프로그램입니다. Codex, Claude Code, Antigravity 같은 AI를 한 화면에서 씁니다. 원하는 대화에서 기부를 켜면 내가 직접 쓴 글을 우리말 AI를 만드는 데 보탭니다.</p>
-            </details>
-            <details>
-              <summary>Codex, Claude Code, Antigravity가 무엇인가요?</summary>
-              <p>OpenAI, Anthropic, Google이 각각 만든 AI 프로그램입니다. 글로 부탁하면 내 컴퓨터의 파일을 읽고 고치는 일을 대신 해 줍니다. 쓰려면 각 회사의 계정이 필요하고, 요금은 각 회사에 냅니다.</p>
-            </details>
-            <details>
-              <summary>돈이 드나요?</summary>
-              <p>두레온은 무료입니다. AI 요금은 쓰던 구독 그대로 각 회사에 냅니다. 두레온은 중간에서 요금을 받지 않습니다.</p>
-            </details>
-            <details>
-              <summary>기부를 켜지 않고 써도 되나요?</summary>
-              <p>됩니다. 켜지 않으면 앱은 운영자에게 아무것도 보내지 않습니다. 사용 통계도 보내지 않습니다.</p>
-            </details>
-            <details>
-              <summary>개인정보는 모두 가려지나요?</summary>
-              <p>전화번호, 주민등록번호, 이메일, 주소, 카드와 계좌 번호, 차량번호, 링크, 비밀번호, 호칭이 붙은 이름은 [전화번호]처럼 바꿉니다. 다만 호칭이나 라벨 없이 쓴 사람 이름, (주) 같은 표기 없는 회사 이름, 시·군·구 이름 없이 쓴 주소는 가려지지 않을 수 있습니다. 내 컴퓨터에서 한 번, 받는 서버에서 한 번 더 가리지만 이런 것은 두 번 다 놓칠 수 있습니다. 회사 일을 하는 폴더는 설정에서 기부 제외로 정해 둘 수 있습니다.</p>
-            </details>
-            <details>
-              <summary>모은 글은 어디에 쓰나요?</summary>
-              <p>한국어 AI를 가르치고 시험하는 데 씁니다. 한국어 AI를 만드는 기업과 연구기관에 제공하고, 운영자는 그 대가를 받을 수 있습니다. 받는 곳은 아직 정해지지 않았습니다. 정해지면 동의 화면에 이름을 적어 다시 동의를 받고, 그 전에는 누구에게도 제공하지 않습니다. 품질을 확인하려고 사람이 일부 글을 읽을 수 있습니다. 운영자는 이름, 이메일, AI 계정을 받지 않습니다. 다만 같은 컴퓨터에서 보낸 글은 같은 번호로 묶이므로, 글 안에 나를 알 수 있는 내용을 쓰면 드러날 수 있습니다.</p>
-            </details>
-            <details>
-              <summary>이미 보낸 글을 지울 수 있나요?</summary>
-              <p>설정의 데이터 기부에 보낸 글이 최근 500건까지 나옵니다. 글마다 있는 철회를 누르면 그 글만, 모두 철회를 누르면 이 컴퓨터에서 보낸 것 전부를 지워 달라고 요청합니다. 동의 철회를 눌러도 전부 지워 달라는 요청이 함께 갑니다. 앱이나 데이터 폴더를 지우면 내 기록을 찾을 수 없으니, 지우기 전에 먼저 철회해 주세요.</p>
-            </details>
-            <details>
-              <summary>설치할 때 Windows가 경고를 띄웁니다.</summary>
-              <p>베타는 아직 Windows에 만든 곳을 등록하는 절차(코드 서명)를 마치지 않아서 "알 수 없는 게시자"라고 표시됩니다. 경고 창에서 "추가 정보"를 누르면 "실행" 단추가 나옵니다. 받은 파일이 맞는지 확인하는 방법은 <a href="#install">설치 방법</a> 옆에 있습니다.</p>
-            </details>
-          </div>
-          <details class="faq-more">
-            <summary>질문 더 보기</summary>
-            <div class="faq">
-            <details>
-              <summary>글은 언제, 어떻게 보내지나요?</summary>
-              <p>기부를 켠 대화에서 글을 쓰면 내 컴퓨터가 바로 검수합니다. 통과한 글은 10분쯤 뒤에 자동으로 보냅니다. 그 전에는 설정의 데이터 기부에서 지울 수 있고, 대화의 기부를 끄면 기다리던 글도 지워집니다. 건강·정치·종교처럼 민감할 수 있는 글은 내가 허락해야 보내고, 7일 안에 허락하지 않으면 지웁니다.</p>
-            </details>
-            <details>
-              <summary>자동 검수는 무엇을 보나요?</summary>
-              <p>내 컴퓨터에서는 세 가지를 봅니다. 직접 친 글인지 보고 붙여 넣은 글은 뺍니다. 다만 여섯 글자가 안 되는 짧은 붙여넣기는 가려내지 못합니다. AI 답변과 많이 겹치는 문장은 뺍니다. 개인정보는 가립니다. 받는 서버는 같은 방식으로 개인정보를 한 번 더 가리고, 가린 뒤 남는 글이 없으면 받지 않습니다. AI 학습 자료로 묶기 전에도 그때의 기준으로 다시 검사합니다.</p>
-            </details>
-            <details>
-              <summary>글 말고 무엇이 함께 가나요?</summary>
-              <p>어느 AI와 나눈 대화인지, 기부를 켠 뒤 몇 번째 글인지, 앞 글을 쓰고 얼마나 지났는지, 무엇을 부탁하는 글인지, 길이가 어느 정도인지 같은 짧은 기록이 함께 갑니다. 정해진 목록에서 고르는 값이고, 내가 쓴 글과 시각만 보고 정합니다. AI의 답변을 보고 정하는 값은 없습니다. 전체 목록은 <a href="#what">보내는 것</a>과 <a href="privacy.html#p2">개인정보 처리방침</a>에 있습니다.</p>
-            </details>
-            <details>
-              <summary>보낸 글이 어떻게 됐는지 볼 수 있나요?</summary>
-              <p>설정의 데이터 기부에 보낸 글마다 상태가 나옵니다. 보관 중인지, 학습 자료 묶음에 실렸는지 볼 수 있습니다.</p>
-            </details>
-            <details>
-              <summary>기부하면 보상을 받나요?</summary>
-              <p>지금은 없습니다. 보상 제도가 정해지면 이 페이지와 앱에서 알립니다. 운영자는 모은 글을 기업·기관에 제공하고 대가를 받을 수 있습니다. 세금 공제를 받는 기부금이 아니어서 기부금 영수증도 없습니다.</p>
-            </details>
-            <details>
-              <summary>대화의 첫 메시지도 기부되나요?</summary>
-              <p>아닙니다. 기부는 대화가 만들어진 뒤 그 대화 화면 위쪽에서 켭니다. 켜기 전에 보낸 메시지는 모으지 않고, 켠 뒤에 직접 친 글부터 모읍니다.</p>
-            </details>
-            <details>
-              <summary>내 AI 계정 정보가 두레온으로 넘어가나요?</summary>
-              <p>아닙니다. 로그인과 대화는 각 AI의 공식 프로그램이 내 컴퓨터에서 직접 합니다. 대화 내용은 운영자를 거치지 않습니다.</p>
-            </details>
-            <details>
-              <summary>AI 회사의 약관에 어긋나지 않나요?</summary>
-              <p>두레온은 각 회사의 공식 프로그램을 고치지 않고 실행하고, 로그인 정보를 운영자에게 보내지 않으며, 요금을 중개하지 않습니다. 기부도 약관을 확인한 세 서비스에서 내가 직접 친 글만 받습니다. 기준으로 삼은 문서는 <a href="ai-services.html">AI 서비스와 약관</a>에 적었습니다. 두레온은 이 회사들과 제휴하거나 승인받은 제품이 아닙니다.</p>
-            </details>
-            <details>
-              <summary>AI의 답변은 왜 보내지 않나요?</summary>
-              <p>AI 회사들의 약관이 자사 AI의 답변으로 경쟁하는 모델을 만드는 것을 제한하기 때문입니다. 약관이 답변을 내놓는 것을 허락하는 AI와 나눈 대화라면 답변까지 함께 보낼 수 있게 준비해 두었습니다. 하지만 지금 두레온이 연결하는 Codex, Claude Code, Antigravity는 모두 허락하지 않아서, 지금은 어떤 답변도 보내지 않습니다. 그런 AI가 생기면 따로 동의를 받습니다.</p>
-            </details>
-            <details>
-              <summary>회사 일로 나눈 대화도 기부해도 되나요?</summary>
-              <p>회사 비밀이나 다른 사람의 개인정보가 있는 대화에서는 켜지 마세요. 기부는 대화마다 따로 켜므로 개인적인 대화에서만 켤 수 있습니다.</p>
-            </details>
-            <details>
-              <summary>누가 기부할 수 있나요?</summary>
-              <p>대한민국에 살며 지금 대한민국에서 쓰는 만 14세 이상입니다. 처음 기부를 켤 때 이 두 가지를 확인합니다. 만 19세 미만이면 부모님(법정대리인)의 동의를 받고 기부해 주세요. 만 14세 미만이나 대한민국 밖에서 보낸 것으로 확인된 글은 지웁니다.</p>
-            </details>
-            <details>
-              <summary>어떤 컴퓨터에서 쓸 수 있나요?</summary>
-              <p>지금은 Windows 10·11 컴퓨터용 베타가 있습니다. Mac용(macOS)은 준비하고 있고, 나오면 이 페이지에 올립니다.</p>
-            </details>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <section id="download" class="soft">
-        <div class="wrap">
-          <div class="section-head">
+      <section id="download" class="cta">
+        <div class="wrap cta-grid">
+          <div class="cta-text">
             <h2>내려받기</h2>
             <p class="lede">무료입니다. 기부는 꺼진 채로 시작합니다.</p>
+            <p class="feature-links"><a href="download.html#install">설치 방법</a><a href="faq.html">자주 묻는 질문</a></p>
           </div>
-          <div class="note gap-bottom" data-unless="collectorOpen">
-            <h3>지금은 미리보기입니다</h3>
-            <p>아직 글을 받는 곳을 열지 않았습니다. 지금은 보내기 직전까지만 써 볼 수 있습니다. 설정에 수집 서버 주소를 직접 넣지 않는 한 기부한 글은 어디로도 보내지 않습니다. 운영자는 아직 주소를 알려 드리지 않으니, 다른 사람이 알려 준 주소는 넣지 마세요. 그동안 기다리던 글은 보내지 않고 7일 뒤 지웁니다. 열리면 이 페이지에서 알립니다.</p>
-          </div>
-          <div class="dl-grid">
-            <div class="dl-files">
-              <div class="getfile light">
+          <div class="getfile">
               <a class="getfile-main" data-getfile="downloadWinUrl" data-pending="곧 공개합니다">
                 <span class="getfile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.3H3V5.1Zm8.4-1.2L21 2.5v8.8h-9.6V3.9ZM3 12.3h7.4v7.3L3 18.5v-6.2Zm8.4 0H21v8.8l-9.6-1.4v-7.4Z"/></svg></span>
                 <span class="getfile-name">
@@ -447,60 +225,9 @@
                 </span>
                 <span class="getfile-cta"><span data-cta>내려받기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></span>
               </a>
-              </div>
-              <details class="dl-hash">
-                <summary>받은 파일이 맞는지 확인하기 <small>선택</small></summary>
-                <div class="dl-hash-body">
-                  <span>아래 값은 이 설치 파일의 지문(SHA-256)입니다. 받은 파일에서 구한 값이 이것과 같으면 같은 파일입니다.</span>
-                  <div class="dl-hash-head">
-                    <span>SHA-256</span>
-                    <button class="copy" type="button" data-copy="downloadWinSha256" data-done="복사했습니다">복사</button>
-                  </div>
-                  <code data-text="downloadWinSha256"></code><span data-fallback>공개할 때 적습니다</span>
-                  <span>Windows의 PowerShell을 열고 아래처럼 입력하면 값이 나옵니다.</span>
-                  <pre><code>Get-FileHash .\<span data-text="downloadWinFile">Dureon-0.1.14-x64.exe</span></code></pre>
-                </div>
-              </details>
-              <div class="dl-other">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M8.5 20h7M12 16.500V20"/></svg>
-                <span><strong>macOS</strong>Apple 실리콘, Intel</span>
-                <span>
-                  <a data-href="downloadMacArmUrl" data-ready="Apple 실리콘용 받기" data-pending="준비 중">준비 중</a>
-                  <a data-href="downloadMacIntelUrl" data-ready="Intel용 받기"></a>
-                </span>
-              </div>
-              <p class="dl-links">
-                <span>업데이트는 자동으로 하지 않습니다. 새 버전은 이 페이지에서 받습니다.</span>
-                <a data-href="sourceUrl">소스 코드</a>
-                <a href="privacy.html">개인정보 처리방침</a>
-                <a href="terms.html">이용약관</a>
-              </p>
-              <p class="dl-links">
-                <span>모은 글은 한국어 AI를 만드는 기업·기관에 제공하고, 운영자는 그 대가를 받을 수 있습니다. 기부자에게 드리는 대가는 지금 없습니다. 세금 공제를 받는 기부금이 아니어서 기부금 영수증은 없습니다.</span>
-              </p>
-            </div>
-            <div id="install">
-              <h3 class="dl-title">설치하고 시작하기</h3>
-              <ol class="install">
-                <li>
-                  <strong>설치 파일을 받아 실행합니다</strong>
-                  <span>Windows 10·11 컴퓨터에서 됩니다. 관리자 권한은 필요 없습니다.</span>
-                </li>
-                <li>
-                  <strong>Windows가 경고를 띄우면</strong>
-                  <span><kbd>추가 정보</kbd>를 누른 뒤 <kbd>실행</kbd>을 누릅니다. 베타라서 나오는 경고입니다.</span>
-                </li>
-                <li>
-                  <strong>쓰던 AI에 로그인합니다</strong>
-                  <span>쓰던 계정으로 로그인하면 바로 쓸 수 있습니다. 기부는 원할 때 켭니다.</span>
-                </li>
-              </ol>
-              <div class="note gap-top">
-                <h3>이 프로그램이 하는 일과 지우는 방법</h3>
-                <p>두레온은 AI와 대화하는 프로그램입니다. 기부를 켠 대화에서만 내가 직접 친 글을 모읍니다.</p>
-                <p>지우려면 Windows 설정 → 앱 → 설치된 앱에서 Dureon을 제거합니다. 제거해도 내 기록이 든 데이터 폴더(사용자 폴더의 <code>.donation-client</code>)는 남습니다. 다 지우려면 먼저 앱에서 철회한 뒤 그 폴더를 지웁니다.</p>
-              </div>
-            </div>
+            <p class="getfile-meta"><span>macOS·Linux는 준비 중</span></p>
+            <p class="getfile-after" data-after-download hidden>내려받기가 시작됐습니다. <a href="download.html#install">설치 방법 보기</a></p>
+            <p class="cta-note" data-unless="collectorOpen"><b>지금은 미리보기입니다.</b> 아직 글을 받는 곳을 열지 않아, 보내기 직전까지만 써 볼 수 있습니다. <a href="download.html">자세히</a></p>
           </div>
         </div>
       </section>
@@ -515,9 +242,10 @@
           </div>
           <nav aria-label="제품">
             <h2>제품</h2>
-            <a href="index.html#download">내려받기</a>
-            <a href="index.html#features">쓰는 법</a>
-            <a href="index.html#faq">자주 묻는 질문</a>
+            <a href="download.html">내려받기</a>
+            <a href="how.html">쓰는 법</a>
+            <a href="data.html">보내는 것</a>
+            <a href="faq.html">자주 묻는 질문</a>
             <a data-href="sourceUrl">소스 코드</a>
           </nav>
           <nav aria-label="약관과 정책">
