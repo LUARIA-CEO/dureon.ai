@@ -300,10 +300,18 @@
               </li>
               <li>
                 Personal data in recognisable formats is masked on your device first, items on sensitive
-                topics wait for your explicit approval, and everything else is sent on its own about 10
+                topics are sent only if you turn on a separate choice for them and then approve each one,
+                and everything else is sent on its own about 10
                 minutes after you write it; until then you can delete it. The collection server masks
                 personal data once more before keeping an item. Masked text is still treated as personal
                 data under the policy.
+              </li>
+              <li data-if="collectorOpen">
+                Records go only to the operator's own collection server; the address is fixed in the app.
+                The server is hosted with Vercel and its database with Supabase, both in the Seoul region.
+                A record is kept for 3 years from the day it arrives and then deleted, and a record you
+                withdraw is deleted right away. No one else receives records yet; before anyone does, the
+                consent screen will name them and ask again.
               </li>
               <li>
                 Records are provided to companies and research institutes building Korean-language AI, and
