@@ -36,7 +36,7 @@ const SITE = {
   //     overseas   "없음"
   retention: "",
   recipients: "",
-  processors: "",
+  processors: "Vercel Inc. (수집 서버 운영, 서울 리전) · Supabase Inc. (기부받은 글의 보관, 서울 리전). 수집을 시작하기 전이라 아직 맡긴 자료는 없습니다.",
   overseas: "",
   // 특허 출원 표시. 한국어 바닥글의 "…일부는 특허출원 중입니다." 뒤에 나온다.
   // 심사청구를 한 출원에만 "(심사중)"을 붙인다. 등록 전에는 "특허"나 "특허받은"이라고 쓰지 않는다.
