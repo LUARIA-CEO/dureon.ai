@@ -23,7 +23,7 @@ const SITE = {
   operator: "이상현",
   contactEmail: "hello@dureon.ai",
   // 보안 취약점을 받는 메일. 비워 두면 문의 메일을 쓴다.
-  securityEmail: "security@dureon.ai",
+  securityEmail: "",
   // 약관·처리방침·보안 정책의 시행일. 예: "2027-01-15".
   // 비어 있으면 세 문서 맨 위에 "시행 전 초안" 안내가 나온다.
   effectiveDate: "2026년 12월 16일",

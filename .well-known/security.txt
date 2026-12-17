@@ -1,4 +1,4 @@
-Contact: mailto:security@dureon.ai
+Contact: mailto:hello@dureon.ai
 Policy: https://dureon.ai/security.html
 Canonical: https://dureon.ai/.well-known/security.txt
 Preferred-Languages: ko, en
